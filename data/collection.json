@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 201,
-  "updatedAt": "2026-11-28T17:39:46.886Z",
+  "totalPulls": 202,
+  "updatedAt": "2026-11-28T22:56:39.658Z",
   "lastPull": {
-    "id": 887,
-    "name": "dragapult",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/887.png",
+    "id": 198,
+    "name": "murkrow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png",
     "types": [
-      "dragon",
-      "ghost"
+      "dark",
+      "flying"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-11-28T17:39:46.886Z"
+    "totalStats": 405,
+    "grade": "R",
+    "pulledAt": "2026-11-28T22:56:39.658Z"
   },
   "pulls": [
+    {
+      "id": 198,
+      "name": "murkrow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-11-28T22:56:39.658Z"
+    },
     {
       "id": 887,
       "name": "dragapult",
@@ -116,18 +128,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-11-25T23:17:55.480Z"
-    },
-    {
-      "id": 623,
-      "name": "golurk",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/623.png",
-      "types": [
-        "ground",
-        "ghost"
-      ],
-      "totalStats": 483,
-      "grade": "R",
-      "pulledAt": "2026-11-25T14:34:22.566Z"
     }
   ],
   "pokemon": {
@@ -606,10 +606,10 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-11-06T03:14:44.500Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T03:14:44.500Z",
-      "lastPulledAt": "2026-11-06T03:14:44.500Z"
+      "lastPulledAt": "2026-11-28T22:56:39.658Z"
     },
     "212": {
       "id": 212,
