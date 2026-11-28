@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 200,
-  "updatedAt": "2026-11-28T09:18:29.903Z",
+  "totalPulls": 201,
+  "updatedAt": "2026-11-28T17:39:46.886Z",
   "lastPull": {
-    "id": 252,
-    "name": "treecko",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+    "id": 887,
+    "name": "dragapult",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/887.png",
     "types": [
-      "grass"
+      "dragon",
+      "ghost"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-11-28T09:18:29.903Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-11-28T17:39:46.886Z"
   },
   "pulls": [
+    {
+      "id": 887,
+      "name": "dragapult",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/887.png",
+      "types": [
+        "dragon",
+        "ghost"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-11-28T17:39:46.886Z"
+    },
     {
       "id": 252,
       "name": "treecko",
@@ -115,18 +128,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-11-25T14:34:22.566Z"
-    },
-    {
-      "id": 567,
-      "name": "archeops",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 567,
-      "grade": "SR",
-      "pulledAt": "2026-11-25T04:10:16.025Z"
     }
   ],
   "pokemon": {
@@ -2466,10 +2467,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-09-20T05:58:18.319Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T05:58:18.319Z",
-      "lastPulledAt": "2026-09-20T05:58:18.319Z"
+      "lastPulledAt": "2026-11-28T17:39:46.886Z"
     },
     "888": {
       "id": 888,
