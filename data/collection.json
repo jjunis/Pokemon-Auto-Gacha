@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 203,
-  "updatedAt": "2026-11-29T03:35:40.851Z",
+  "totalPulls": 204,
+  "updatedAt": "2026-11-29T12:33:24.283Z",
   "lastPull": {
-    "id": 126,
-    "name": "magmar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+    "id": 517,
+    "name": "munna",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png",
     "types": [
-      "fire"
+      "psychic"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-11-29T03:35:40.851Z"
+    "totalStats": 292,
+    "grade": "N",
+    "pulledAt": "2026-11-29T12:33:24.283Z"
   },
   "pulls": [
+    {
+      "id": 517,
+      "name": "munna",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 292,
+      "grade": "N",
+      "pulledAt": "2026-11-29T12:33:24.283Z"
+    },
     {
       "id": 126,
       "name": "magmar",
@@ -115,18 +126,6 @@
       "totalStats": 545,
       "grade": "SR",
       "pulledAt": "2026-11-26T15:26:41.758Z"
-    },
-    {
-      "id": 721,
-      "name": "volcanion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
-      "types": [
-        "fire",
-        "water"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-11-26T05:11:59.625Z"
     }
   ],
   "pokemon": {
@@ -1507,6 +1506,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T11:58:05.774Z",
       "lastPulledAt": "2026-09-24T11:58:05.774Z"
+    },
+    "517": {
+      "id": 517,
+      "name": "munna",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 292,
+      "grade": "N",
+      "pulledAt": "2026-11-29T12:33:24.283Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T12:33:24.283Z",
+      "lastPulledAt": "2026-11-29T12:33:24.283Z"
     },
     "530": {
       "id": 530,
