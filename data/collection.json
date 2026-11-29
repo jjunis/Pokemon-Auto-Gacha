@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 202,
-  "updatedAt": "2026-11-28T22:56:39.658Z",
+  "totalPulls": 203,
+  "updatedAt": "2026-11-29T03:35:40.851Z",
   "lastPull": {
-    "id": 198,
-    "name": "murkrow",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png",
+    "id": 126,
+    "name": "magmar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
     "types": [
-      "dark",
-      "flying"
+      "fire"
     ],
-    "totalStats": 405,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-11-28T22:56:39.658Z"
+    "pulledAt": "2026-11-29T03:35:40.851Z"
   },
   "pulls": [
+    {
+      "id": 126,
+      "name": "magmar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-11-29T03:35:40.851Z"
+    },
     {
       "id": 198,
       "name": "murkrow",
@@ -117,17 +127,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-11-26T05:11:59.625Z"
-    },
-    {
-      "id": 943,
-      "name": "mabosstiff",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-11-25T23:17:55.480Z"
     }
   ],
   "pokemon": {
@@ -485,6 +484,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T20:35:20.762Z",
       "lastPulledAt": "2026-11-08T20:35:20.762Z"
+    },
+    "126": {
+      "id": 126,
+      "name": "magmar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-11-29T03:35:40.851Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T03:35:40.851Z",
+      "lastPulledAt": "2026-11-29T03:35:40.851Z"
     },
     "136": {
       "id": 136,
