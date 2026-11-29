@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 204,
-  "updatedAt": "2026-11-29T12:33:24.283Z",
+  "totalPulls": 205,
+  "updatedAt": "2026-11-29T20:52:36.717Z",
   "lastPull": {
-    "id": 517,
-    "name": "munna",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png",
+    "id": 217,
+    "name": "ursaring",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
     "types": [
-      "psychic"
+      "normal"
     ],
-    "totalStats": 292,
-    "grade": "N",
-    "pulledAt": "2026-11-29T12:33:24.283Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-11-29T20:52:36.717Z"
   },
   "pulls": [
+    {
+      "id": 217,
+      "name": "ursaring",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T20:52:36.717Z"
+    },
     {
       "id": 517,
       "name": "munna",
@@ -114,18 +125,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-11-26T23:57:44.839Z"
-    },
-    {
-      "id": 468,
-      "name": "togekiss",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/468.png",
-      "types": [
-        "fairy",
-        "flying"
-      ],
-      "totalStats": 545,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T15:26:41.758Z"
     }
   ],
   "pokemon": {
@@ -655,6 +654,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T20:37:03.004Z",
       "lastPulledAt": "2026-09-28T20:37:03.004Z"
+    },
+    "217": {
+      "id": 217,
+      "name": "ursaring",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T20:52:36.717Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T20:52:36.717Z",
+      "lastPulledAt": "2026-11-29T20:52:36.717Z"
     },
     "218": {
       "id": 218,
