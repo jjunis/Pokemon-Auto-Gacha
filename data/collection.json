@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 205,
-  "updatedAt": "2026-11-29T20:52:36.717Z",
+  "totalPulls": 206,
+  "updatedAt": "2026-11-30T02:29:02.509Z",
   "lastPull": {
-    "id": 217,
-    "name": "ursaring",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+    "id": 1019,
+    "name": "hydrapple",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
     "types": [
-      "normal"
+      "grass",
+      "dragon"
     ],
-    "totalStats": 500,
+    "totalStats": 540,
     "grade": "SR",
-    "pulledAt": "2026-11-29T20:52:36.717Z"
+    "pulledAt": "2026-11-30T02:29:02.509Z"
   },
   "pulls": [
+    {
+      "id": 1019,
+      "name": "hydrapple",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T02:29:02.509Z"
+    },
     {
       "id": 217,
       "name": "ursaring",
@@ -114,17 +127,6 @@
       "totalStats": 489,
       "grade": "R",
       "pulledAt": "2026-11-27T08:00:27.972Z"
-    },
-    {
-      "id": 27,
-      "name": "sandshrew",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-11-26T23:57:44.839Z"
     }
   ],
   "pokemon": {
@@ -2991,6 +2993,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T23:18:59.370Z",
       "lastPulledAt": "2026-11-22T23:18:59.370Z"
+    },
+    "1019": {
+      "id": 1019,
+      "name": "hydrapple",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T02:29:02.509Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T02:29:02.509Z",
+      "lastPulledAt": "2026-11-30T02:29:02.509Z"
     },
     "1025": {
       "id": 1025,
