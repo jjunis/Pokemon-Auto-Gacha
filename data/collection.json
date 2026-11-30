@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 206,
-  "updatedAt": "2026-11-30T02:29:02.509Z",
+  "totalPulls": 207,
+  "updatedAt": "2026-11-30T12:10:16.308Z",
   "lastPull": {
-    "id": 1019,
-    "name": "hydrapple",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+    "id": 990,
+    "name": "iron-treads",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png",
     "types": [
-      "grass",
-      "dragon"
+      "ground",
+      "steel"
     ],
-    "totalStats": 540,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2026-11-30T02:29:02.509Z"
+    "pulledAt": "2026-11-30T12:10:16.308Z"
   },
   "pulls": [
+    {
+      "id": 990,
+      "name": "iron-treads",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png",
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T12:10:16.308Z"
+    },
     {
       "id": 1019,
       "name": "hydrapple",
@@ -116,17 +128,6 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-11-27T18:08:13.761Z"
-    },
-    {
-      "id": 916,
-      "name": "oinkologne-male",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 489,
-      "grade": "R",
-      "pulledAt": "2026-11-27T08:00:27.972Z"
     }
   ],
   "pokemon": {
@@ -2930,6 +2931,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T17:38:18.998Z",
       "lastPulledAt": "2026-11-05T17:38:18.998Z"
+    },
+    "990": {
+      "id": 990,
+      "name": "iron-treads",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png",
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T12:10:16.308Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T12:10:16.308Z",
+      "lastPulledAt": "2026-11-30T12:10:16.308Z"
     },
     "1002": {
       "id": 1002,
