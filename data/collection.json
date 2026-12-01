@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 208,
-  "updatedAt": "2026-12-01T02:04:18.078Z",
+  "totalPulls": 209,
+  "updatedAt": "2026-12-01T19:07:51.311Z",
   "lastPull": {
-    "id": 184,
-    "name": "azumarill",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
+    "id": 575,
+    "name": "gothorita",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png",
     "types": [
-      "water",
-      "fairy"
+      "psychic"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-01T02:04:18.078Z"
+    "totalStats": 390,
+    "grade": "N",
+    "pulledAt": "2026-12-01T19:07:51.311Z"
   },
   "pulls": [
+    {
+      "id": 575,
+      "name": "gothorita",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 390,
+      "grade": "N",
+      "pulledAt": "2026-12-01T19:07:51.311Z"
+    },
     {
       "id": 184,
       "name": "azumarill",
@@ -118,17 +128,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-11-28T09:18:29.903Z"
-    },
-    {
-      "id": 223,
-      "name": "remoraid",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/223.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-11-28T01:26:47.760Z"
     }
   ],
   "pokemon": {
@@ -1814,10 +1813,10 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-09-16T06:27:52.582Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T06:27:52.582Z",
-      "lastPulledAt": "2026-09-16T06:27:52.582Z"
+      "lastPulledAt": "2026-12-01T19:07:51.311Z"
     },
     "578": {
       "id": 578,
