@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 210,
-  "updatedAt": "2026-12-02T15:36:12.773Z",
+  "totalPulls": 211,
+  "updatedAt": "2026-12-03T17:28:46.227Z",
   "lastPull": {
-    "id": 874,
-    "name": "stonjourner",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/874.png",
+    "id": 939,
+    "name": "bellibolt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
     "types": [
-      "rock"
+      "electric"
     ],
-    "totalStats": 470,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-02T15:36:12.773Z"
+    "pulledAt": "2026-12-03T17:28:46.227Z"
   },
   "pulls": [
+    {
+      "id": 939,
+      "name": "bellibolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-03T17:28:46.227Z"
+    },
     {
       "id": 874,
       "name": "stonjourner",
@@ -116,18 +127,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-11-28T22:56:39.658Z"
-    },
-    {
-      "id": 887,
-      "name": "dragapult",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/887.png",
-      "types": [
-        "dragon",
-        "ghost"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-11-28T17:39:46.886Z"
     }
   ],
   "pokemon": {
@@ -2802,10 +2801,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-09-25T06:42:06.953Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T06:42:06.953Z",
-      "lastPulledAt": "2026-09-25T06:42:06.953Z"
+      "lastPulledAt": "2026-12-03T17:28:46.227Z"
     },
     "943": {
       "id": 943,
