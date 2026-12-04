@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 211,
-  "updatedAt": "2026-12-03T17:28:46.227Z",
+  "totalPulls": 212,
+  "updatedAt": "2026-12-04T09:15:28.153Z",
   "lastPull": {
-    "id": 939,
-    "name": "bellibolt",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
+    "id": 972,
+    "name": "houndstone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
     "types": [
-      "electric"
+      "ghost"
     ],
-    "totalStats": 495,
+    "totalStats": 488,
     "grade": "R",
-    "pulledAt": "2026-12-03T17:28:46.227Z"
+    "pulledAt": "2026-12-04T09:15:28.153Z"
   },
   "pulls": [
+    {
+      "id": 972,
+      "name": "houndstone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 488,
+      "grade": "R",
+      "pulledAt": "2026-12-04T09:15:28.153Z"
+    },
     {
       "id": 939,
       "name": "bellibolt",
@@ -115,18 +126,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-11-29T03:35:40.851Z"
-    },
-    {
-      "id": 198,
-      "name": "murkrow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/198.png",
-      "types": [
-        "dark",
-        "flying"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-11-28T22:56:39.658Z"
     }
   ],
   "pokemon": {
@@ -2914,6 +2913,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T23:06:48.363Z",
       "lastPulledAt": "2026-11-07T23:06:48.363Z"
+    },
+    "972": {
+      "id": 972,
+      "name": "houndstone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 488,
+      "grade": "R",
+      "pulledAt": "2026-12-04T09:15:28.153Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T09:15:28.153Z",
+      "lastPulledAt": "2026-12-04T09:15:28.153Z"
     },
     "974": {
       "id": 974,
