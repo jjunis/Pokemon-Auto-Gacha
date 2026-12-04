@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 212,
-  "updatedAt": "2026-12-04T09:15:28.153Z",
+  "totalPulls": 213,
+  "updatedAt": "2026-12-04T18:07:38.606Z",
   "lastPull": {
-    "id": 972,
-    "name": "houndstone",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+    "id": 927,
+    "name": "dachsbun",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png",
     "types": [
-      "ghost"
+      "fairy"
     ],
-    "totalStats": 488,
+    "totalStats": 477,
     "grade": "R",
-    "pulledAt": "2026-12-04T09:15:28.153Z"
+    "pulledAt": "2026-12-04T18:07:38.606Z"
   },
   "pulls": [
+    {
+      "id": 927,
+      "name": "dachsbun",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 477,
+      "grade": "R",
+      "pulledAt": "2026-12-04T18:07:38.606Z"
+    },
     {
       "id": 972,
       "name": "houndstone",
@@ -115,17 +126,6 @@
       "totalStats": 292,
       "grade": "N",
       "pulledAt": "2026-11-29T12:33:24.283Z"
-    },
-    {
-      "id": 126,
-      "name": "magmar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/126.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-11-29T03:35:40.851Z"
     }
   ],
   "pokemon": {
@@ -2740,10 +2740,10 @@
       "totalStats": 477,
       "grade": "R",
       "pulledAt": "2026-09-19T12:55:31.422Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T12:55:31.422Z",
-      "lastPulledAt": "2026-09-19T12:55:31.422Z"
+      "lastPulledAt": "2026-12-04T18:07:38.606Z"
     },
     "934": {
       "id": 934,
