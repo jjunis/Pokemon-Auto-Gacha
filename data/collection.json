@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 216,
-  "updatedAt": "2026-12-05T17:32:40.465Z",
+  "totalPulls": 217,
+  "updatedAt": "2026-12-05T23:27:26.190Z",
   "lastPull": {
-    "id": 935,
-    "name": "charcadet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
+    "id": 381,
+    "name": "latios",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
     "types": [
-      "fire"
+      "dragon",
+      "psychic"
     ],
-    "totalStats": 255,
-    "grade": "N",
-    "pulledAt": "2026-12-05T17:32:40.465Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-05T23:27:26.190Z"
   },
   "pulls": [
+    {
+      "id": 381,
+      "name": "latios",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-05T23:27:26.190Z"
+    },
     {
       "id": 935,
       "name": "charcadet",
@@ -113,18 +126,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-01T02:04:18.078Z"
-    },
-    {
-      "id": 990,
-      "name": "iron-treads",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png",
-      "types": [
-        "ground",
-        "steel"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-11-30T12:10:16.308Z"
     }
   ],
   "pokemon": {
@@ -1179,6 +1180,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T11:57:52.663Z",
       "lastPulledAt": "2026-09-16T11:57:52.663Z"
+    },
+    "381": {
+      "id": 381,
+      "name": "latios",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-05T23:27:26.190Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T23:27:26.190Z",
+      "lastPulledAt": "2026-12-05T23:27:26.190Z"
     },
     "382": {
       "id": 382,
