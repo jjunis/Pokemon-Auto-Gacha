@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 215,
-  "updatedAt": "2026-12-05T08:49:40.211Z",
+  "totalPulls": 216,
+  "updatedAt": "2026-12-05T17:32:40.465Z",
   "lastPull": {
-    "id": 245,
-    "name": "suicune",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/245.png",
+    "id": 935,
+    "name": "charcadet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
     "types": [
-      "water"
+      "fire"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-05T08:49:40.211Z"
+    "totalStats": 255,
+    "grade": "N",
+    "pulledAt": "2026-12-05T17:32:40.465Z"
   },
   "pulls": [
+    {
+      "id": 935,
+      "name": "charcadet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 255,
+      "grade": "N",
+      "pulledAt": "2026-12-05T17:32:40.465Z"
+    },
     {
       "id": 245,
       "name": "suicune",
@@ -114,18 +125,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-11-30T12:10:16.308Z"
-    },
-    {
-      "id": 1019,
-      "name": "hydrapple",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
-      "types": [
-        "grass",
-        "dragon"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-11-30T02:29:02.509Z"
     }
   ],
   "pokemon": {
@@ -2770,10 +2769,10 @@
       "totalStats": 255,
       "grade": "N",
       "pulledAt": "2026-11-04T01:43:13.050Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-04T01:43:13.050Z",
-      "lastPulledAt": "2026-11-04T01:43:13.050Z"
+      "lastPulledAt": "2026-12-05T17:32:40.465Z"
     },
     "938": {
       "id": 938,
