@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 217,
-  "updatedAt": "2026-12-05T23:27:26.190Z",
+  "totalPulls": 218,
+  "updatedAt": "2026-12-06T04:13:26.799Z",
   "lastPull": {
-    "id": 381,
-    "name": "latios",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
+    "id": 689,
+    "name": "barbaracle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png",
     "types": [
-      "dragon",
-      "psychic"
+      "rock",
+      "water"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-05T23:27:26.190Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-06T04:13:26.799Z"
   },
   "pulls": [
+    {
+      "id": 689,
+      "name": "barbaracle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T04:13:26.799Z"
+    },
     {
       "id": 381,
       "name": "latios",
@@ -114,18 +126,6 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-12-01T19:07:51.311Z"
-    },
-    {
-      "id": 184,
-      "name": "azumarill",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/184.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-01T02:04:18.078Z"
     }
   ],
   "pokemon": {
@@ -2094,6 +2094,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T18:53:44.754Z",
       "lastPulledAt": "2026-11-01T18:53:44.754Z"
+    },
+    "689": {
+      "id": 689,
+      "name": "barbaracle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T04:13:26.799Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T04:13:26.799Z",
+      "lastPulledAt": "2026-12-06T04:13:26.799Z"
     },
     "693": {
       "id": 693,
