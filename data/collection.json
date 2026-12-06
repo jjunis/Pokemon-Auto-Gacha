@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 219,
-  "updatedAt": "2026-12-06T13:41:04.361Z",
+  "totalPulls": 220,
+  "updatedAt": "2026-12-06T21:31:27.404Z",
   "lastPull": {
-    "id": 450,
-    "name": "hippowdon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png",
+    "id": 782,
+    "name": "jangmo-o",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png",
     "types": [
-      "ground"
+      "dragon"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-06T13:41:04.361Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-06T21:31:27.404Z"
   },
   "pulls": [
+    {
+      "id": 782,
+      "name": "jangmo-o",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-06T21:31:27.404Z"
+    },
     {
       "id": 450,
       "name": "hippowdon",
@@ -114,17 +125,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-03T17:28:46.227Z"
-    },
-    {
-      "id": 874,
-      "name": "stonjourner",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/874.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-02T15:36:12.773Z"
     }
   ],
   "pokemon": {
@@ -2374,6 +2374,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-09T16:06:01.453Z",
       "lastPulledAt": "2026-11-09T16:06:01.453Z"
+    },
+    "782": {
+      "id": 782,
+      "name": "jangmo-o",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-06T21:31:27.404Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T21:31:27.404Z",
+      "lastPulledAt": "2026-12-06T21:31:27.404Z"
     },
     "783": {
       "id": 783,
