@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 218,
-  "updatedAt": "2026-12-06T04:13:26.799Z",
+  "totalPulls": 219,
+  "updatedAt": "2026-12-06T13:41:04.361Z",
   "lastPull": {
-    "id": 689,
-    "name": "barbaracle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png",
+    "id": 450,
+    "name": "hippowdon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png",
     "types": [
-      "rock",
-      "water"
+      "ground"
     ],
-    "totalStats": 500,
+    "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2026-12-06T04:13:26.799Z"
+    "pulledAt": "2026-12-06T13:41:04.361Z"
   },
   "pulls": [
+    {
+      "id": 450,
+      "name": "hippowdon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T13:41:04.361Z"
+    },
     {
       "id": 689,
       "name": "barbaracle",
@@ -115,17 +125,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-02T15:36:12.773Z"
-    },
-    {
-      "id": 575,
-      "name": "gothorita",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 390,
-      "grade": "N",
-      "pulledAt": "2026-12-01T19:07:51.311Z"
     }
   ],
   "pokemon": {
@@ -1366,6 +1365,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T15:44:42.942Z",
       "lastPulledAt": "2026-11-07T15:44:42.942Z"
+    },
+    "450": {
+      "id": 450,
+      "name": "hippowdon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T13:41:04.361Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T13:41:04.361Z",
+      "lastPulledAt": "2026-12-06T13:41:04.361Z"
     },
     "464": {
       "id": 464,
