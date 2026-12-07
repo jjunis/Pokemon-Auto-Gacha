@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 220,
-  "updatedAt": "2026-12-06T21:31:27.404Z",
+  "totalPulls": 221,
+  "updatedAt": "2026-12-07T02:52:25.400Z",
   "lastPull": {
-    "id": 782,
-    "name": "jangmo-o",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png",
+    "id": 928,
+    "name": "smoliv",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
     "types": [
-      "dragon"
+      "grass",
+      "normal"
     ],
-    "totalStats": 300,
+    "totalStats": 260,
     "grade": "N",
-    "pulledAt": "2026-12-06T21:31:27.404Z"
+    "pulledAt": "2026-12-07T02:52:25.400Z"
   },
   "pulls": [
+    {
+      "id": 928,
+      "name": "smoliv",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
+      "types": [
+        "grass",
+        "normal"
+      ],
+      "totalStats": 260,
+      "grade": "N",
+      "pulledAt": "2026-12-07T02:52:25.400Z"
+    },
     {
       "id": 782,
       "name": "jangmo-o",
@@ -114,17 +127,6 @@
       "totalStats": 488,
       "grade": "R",
       "pulledAt": "2026-12-04T09:15:28.153Z"
-    },
-    {
-      "id": 939,
-      "name": "bellibolt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-03T17:28:46.227Z"
     }
   ],
   "pokemon": {
@@ -2805,6 +2807,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T12:55:31.422Z",
       "lastPulledAt": "2026-12-04T18:07:38.606Z"
+    },
+    "928": {
+      "id": 928,
+      "name": "smoliv",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
+      "types": [
+        "grass",
+        "normal"
+      ],
+      "totalStats": 260,
+      "grade": "N",
+      "pulledAt": "2026-12-07T02:52:25.400Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T02:52:25.400Z",
+      "lastPulledAt": "2026-12-07T02:52:25.400Z"
     },
     "934": {
       "id": 934,
