@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 223,
-  "updatedAt": "2026-12-08T02:38:50.152Z",
+  "totalPulls": 224,
+  "updatedAt": "2026-12-08T13:41:33.154Z",
   "lastPull": {
-    "id": 478,
-    "name": "froslass",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
+    "id": 509,
+    "name": "purrloin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
     "types": [
-      "ice",
-      "ghost"
+      "dark"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-08T02:38:50.152Z"
+    "totalStats": 281,
+    "grade": "N",
+    "pulledAt": "2026-12-08T13:41:33.154Z"
   },
   "pulls": [
+    {
+      "id": 509,
+      "name": "purrloin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 281,
+      "grade": "N",
+      "pulledAt": "2026-12-08T13:41:33.154Z"
+    },
     {
       "id": 478,
       "name": "froslass",
@@ -118,17 +128,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-05T08:49:40.211Z"
-    },
-    {
-      "id": 1024,
-      "name": "terapagos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-05T00:54:20.856Z"
     }
   ],
   "pokemon": {
@@ -1558,6 +1557,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-15T03:09:25.140Z",
       "lastPulledAt": "2026-11-15T03:09:25.140Z"
+    },
+    "509": {
+      "id": 509,
+      "name": "purrloin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 281,
+      "grade": "N",
+      "pulledAt": "2026-12-08T13:41:33.154Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T13:41:33.154Z",
+      "lastPulledAt": "2026-12-08T13:41:33.154Z"
     },
     "512": {
       "id": 512,
