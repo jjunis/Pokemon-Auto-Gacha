@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 222,
-  "updatedAt": "2026-12-07T12:47:43.589Z",
+  "totalPulls": 223,
+  "updatedAt": "2026-12-08T02:38:50.152Z",
   "lastPull": {
-    "id": 461,
-    "name": "weavile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+    "id": 478,
+    "name": "froslass",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
     "types": [
-      "dark",
-      "ice"
+      "ice",
+      "ghost"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-12-07T12:47:43.589Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-08T02:38:50.152Z"
   },
   "pulls": [
+    {
+      "id": 478,
+      "name": "froslass",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
+      "types": [
+        "ice",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-08T02:38:50.152Z"
+    },
     {
       "id": 461,
       "name": "weavile",
@@ -117,17 +129,6 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-12-05T00:54:20.856Z"
-    },
-    {
-      "id": 927,
-      "name": "dachsbun",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 477,
-      "grade": "R",
-      "pulledAt": "2026-12-04T18:07:38.606Z"
     }
   ],
   "pokemon": {
@@ -1462,6 +1463,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T22:23:57.323Z",
       "lastPulledAt": "2026-11-19T08:37:06.260Z"
+    },
+    "478": {
+      "id": 478,
+      "name": "froslass",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
+      "types": [
+        "ice",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-08T02:38:50.152Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T02:38:50.152Z",
+      "lastPulledAt": "2026-12-08T02:38:50.152Z"
     },
     "482": {
       "id": 482,
