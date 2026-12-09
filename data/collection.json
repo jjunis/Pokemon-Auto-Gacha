@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 225,
-  "updatedAt": "2026-12-09T00:22:25.062Z",
+  "totalPulls": 226,
+  "updatedAt": "2026-12-09T11:51:18.629Z",
   "lastPull": {
-    "id": 105,
-    "name": "marowak",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
+    "id": 176,
+    "name": "togetic",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
     "types": [
-      "ground"
+      "fairy",
+      "flying"
     ],
-    "totalStats": 425,
+    "totalStats": 405,
     "grade": "R",
-    "pulledAt": "2026-12-09T00:22:25.062Z"
+    "pulledAt": "2026-12-09T11:51:18.629Z"
   },
   "pulls": [
+    {
+      "id": 176,
+      "name": "togetic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-09T11:51:18.629Z"
+    },
     {
       "id": 105,
       "name": "marowak",
@@ -117,17 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-05T23:27:26.190Z"
-    },
-    {
-      "id": 935,
-      "name": "charcadet",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 255,
-      "grade": "N",
-      "pulledAt": "2026-12-05T17:32:40.465Z"
     }
   ],
   "pokemon": {
@@ -576,6 +578,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-19T23:49:44.800Z",
       "lastPulledAt": "2026-11-19T23:49:44.800Z"
+    },
+    "176": {
+      "id": 176,
+      "name": "togetic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-09T11:51:18.629Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T11:51:18.629Z",
+      "lastPulledAt": "2026-12-09T11:51:18.629Z"
     },
     "184": {
       "id": 184,
