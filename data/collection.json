@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 227,
-  "updatedAt": "2026-12-10T02:32:06.059Z",
+  "totalPulls": 228,
+  "updatedAt": "2026-12-10T17:19:15.608Z",
   "lastPull": {
-    "id": 97,
-    "name": "hypno",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+    "id": 747,
+    "name": "mareanie",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png",
     "types": [
-      "psychic"
+      "poison",
+      "water"
     ],
-    "totalStats": 483,
-    "grade": "R",
-    "pulledAt": "2026-12-10T02:32:06.059Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-10T17:19:15.608Z"
   },
   "pulls": [
+    {
+      "id": 747,
+      "name": "mareanie",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png",
+      "types": [
+        "poison",
+        "water"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-10T17:19:15.608Z"
+    },
     {
       "id": 97,
       "name": "hypno",
@@ -116,18 +129,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-06T13:41:04.361Z"
-    },
-    {
-      "id": 689,
-      "name": "barbaracle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/689.png",
-      "types": [
-        "rock",
-        "water"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T04:13:26.799Z"
     }
   ],
   "pokemon": {
@@ -2375,6 +2376,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T08:54:17.842Z",
       "lastPulledAt": "2026-09-19T08:54:17.842Z"
+    },
+    "747": {
+      "id": 747,
+      "name": "mareanie",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png",
+      "types": [
+        "poison",
+        "water"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-10T17:19:15.608Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-10T17:19:15.608Z",
+      "lastPulledAt": "2026-12-10T17:19:15.608Z"
     },
     "751": {
       "id": 751,
