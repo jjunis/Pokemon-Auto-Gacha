@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 226,
-  "updatedAt": "2026-12-09T11:51:18.629Z",
+  "totalPulls": 227,
+  "updatedAt": "2026-12-10T02:32:06.059Z",
   "lastPull": {
-    "id": 176,
-    "name": "togetic",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+    "id": 97,
+    "name": "hypno",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
     "types": [
-      "fairy",
-      "flying"
+      "psychic"
     ],
-    "totalStats": 405,
+    "totalStats": 483,
     "grade": "R",
-    "pulledAt": "2026-12-09T11:51:18.629Z"
+    "pulledAt": "2026-12-10T02:32:06.059Z"
   },
   "pulls": [
+    {
+      "id": 97,
+      "name": "hypno",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 483,
+      "grade": "R",
+      "pulledAt": "2026-12-10T02:32:06.059Z"
+    },
     {
       "id": 176,
       "name": "togetic",
@@ -118,18 +128,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-06T04:13:26.799Z"
-    },
-    {
-      "id": 381,
-      "name": "latios",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
-      "types": [
-        "dragon",
-        "psychic"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-05T23:27:26.190Z"
     }
   ],
   "pokemon": {
@@ -411,6 +409,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T07:24:23.416Z",
       "lastPulledAt": "2026-09-30T07:24:23.416Z"
+    },
+    "97": {
+      "id": 97,
+      "name": "hypno",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 483,
+      "grade": "R",
+      "pulledAt": "2026-12-10T02:32:06.059Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-10T02:32:06.059Z",
+      "lastPulledAt": "2026-12-10T02:32:06.059Z"
     },
     "100": {
       "id": 100,
