@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 228,
-  "updatedAt": "2026-12-10T17:19:15.608Z",
+  "totalPulls": 229,
+  "updatedAt": "2026-12-11T08:34:41.423Z",
   "lastPull": {
-    "id": 747,
-    "name": "mareanie",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png",
+    "id": 461,
+    "name": "weavile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
     "types": [
-      "poison",
-      "water"
+      "dark",
+      "ice"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-10T17:19:15.608Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-11T08:34:41.423Z"
   },
   "pulls": [
+    {
+      "id": 461,
+      "name": "weavile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+      "types": [
+        "dark",
+        "ice"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-11T08:34:41.423Z"
+    },
     {
       "id": 747,
       "name": "mareanie",
@@ -118,17 +130,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-06T21:31:27.404Z"
-    },
-    {
-      "id": 450,
-      "name": "hippowdon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/450.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T13:41:04.361Z"
     }
   ],
   "pokemon": {
@@ -1442,10 +1443,10 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-07T12:47:43.589Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-07T12:47:43.589Z",
-      "lastPulledAt": "2026-12-07T12:47:43.589Z"
+      "lastPulledAt": "2026-12-11T08:34:41.423Z"
     },
     "464": {
       "id": 464,
