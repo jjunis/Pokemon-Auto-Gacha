@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 230,
-  "updatedAt": "2026-12-12T01:53:05.309Z",
+  "totalPulls": 231,
+  "updatedAt": "2026-12-12T16:36:22.528Z",
   "lastPull": {
-    "id": 1000,
-    "name": "gholdengo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
+    "id": 734,
+    "name": "yungoos",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png",
     "types": [
-      "steel",
-      "ghost"
+      "normal"
     ],
-    "totalStats": 550,
-    "grade": "SR",
-    "pulledAt": "2026-12-12T01:53:05.309Z"
+    "totalStats": 253,
+    "grade": "N",
+    "pulledAt": "2026-12-12T16:36:22.528Z"
   },
   "pulls": [
+    {
+      "id": 734,
+      "name": "yungoos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 253,
+      "grade": "N",
+      "pulledAt": "2026-12-12T16:36:22.528Z"
+    },
     {
       "id": 1000,
       "name": "gholdengo",
@@ -119,18 +129,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-07T12:47:43.589Z"
-    },
-    {
-      "id": 928,
-      "name": "smoliv",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
-      "types": [
-        "grass",
-        "normal"
-      ],
-      "totalStats": 260,
-      "grade": "N",
-      "pulledAt": "2026-12-07T02:52:25.400Z"
     }
   ],
   "pokemon": {
@@ -2347,6 +2345,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T07:24:20.143Z",
       "lastPulledAt": "2026-09-22T07:24:20.143Z"
+    },
+    "734": {
+      "id": 734,
+      "name": "yungoos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 253,
+      "grade": "N",
+      "pulledAt": "2026-12-12T16:36:22.528Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-12T16:36:22.528Z",
+      "lastPulledAt": "2026-12-12T16:36:22.528Z"
     },
     "735": {
       "id": 735,
