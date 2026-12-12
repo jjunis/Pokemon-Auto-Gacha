@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 229,
-  "updatedAt": "2026-12-11T08:34:41.423Z",
+  "totalPulls": 230,
+  "updatedAt": "2026-12-12T01:53:05.309Z",
   "lastPull": {
-    "id": 461,
-    "name": "weavile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+    "id": 1000,
+    "name": "gholdengo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
     "types": [
-      "dark",
-      "ice"
+      "steel",
+      "ghost"
     ],
-    "totalStats": 510,
+    "totalStats": 550,
     "grade": "SR",
-    "pulledAt": "2026-12-11T08:34:41.423Z"
+    "pulledAt": "2026-12-12T01:53:05.309Z"
   },
   "pulls": [
+    {
+      "id": 1000,
+      "name": "gholdengo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 550,
+      "grade": "SR",
+      "pulledAt": "2026-12-12T01:53:05.309Z"
+    },
     {
       "id": 461,
       "name": "weavile",
@@ -119,17 +131,6 @@
       "totalStats": 260,
       "grade": "N",
       "pulledAt": "2026-12-07T02:52:25.400Z"
-    },
-    {
-      "id": 782,
-      "name": "jangmo-o",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/782.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-06T21:31:27.404Z"
     }
   ],
   "pokemon": {
@@ -3182,6 +3183,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-30T12:10:16.308Z",
       "lastPulledAt": "2026-11-30T12:10:16.308Z"
+    },
+    "1000": {
+      "id": 1000,
+      "name": "gholdengo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "totalStats": 550,
+      "grade": "SR",
+      "pulledAt": "2026-12-12T01:53:05.309Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-12T01:53:05.309Z",
+      "lastPulledAt": "2026-12-12T01:53:05.309Z"
     },
     "1002": {
       "id": 1002,
