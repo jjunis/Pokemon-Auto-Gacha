@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 231,
-  "updatedAt": "2026-12-12T16:36:22.528Z",
+  "totalPulls": 232,
+  "updatedAt": "2026-12-13T06:37:04.995Z",
   "lastPull": {
-    "id": 734,
-    "name": "yungoos",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png",
+    "id": 500,
+    "name": "emboar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
     "types": [
-      "normal"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 253,
-    "grade": "N",
-    "pulledAt": "2026-12-12T16:36:22.528Z"
+    "totalStats": 528,
+    "grade": "SR",
+    "pulledAt": "2026-12-13T06:37:04.995Z"
   },
   "pulls": [
+    {
+      "id": 500,
+      "name": "emboar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 528,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T06:37:04.995Z"
+    },
     {
       "id": 734,
       "name": "yungoos",
@@ -117,18 +130,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-08T02:38:50.152Z"
-    },
-    {
-      "id": 461,
-      "name": "weavile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
-      "types": [
-        "dark",
-        "ice"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-07T12:47:43.589Z"
     }
   ],
   "pokemon": {
@@ -1604,6 +1605,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-15T03:09:25.140Z",
       "lastPulledAt": "2026-11-15T03:09:25.140Z"
+    },
+    "500": {
+      "id": 500,
+      "name": "emboar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 528,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T06:37:04.995Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T06:37:04.995Z",
+      "lastPulledAt": "2026-12-13T06:37:04.995Z"
     },
     "509": {
       "id": 509,
