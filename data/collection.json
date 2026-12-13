@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 232,
-  "updatedAt": "2026-12-13T06:37:04.995Z",
+  "totalPulls": 233,
+  "updatedAt": "2026-12-13T22:15:15.243Z",
   "lastPull": {
-    "id": 500,
-    "name": "emboar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
+    "id": 294,
+    "name": "loudred",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
     "types": [
-      "fire",
-      "fighting"
+      "normal"
     ],
-    "totalStats": 528,
-    "grade": "SR",
-    "pulledAt": "2026-12-13T06:37:04.995Z"
+    "totalStats": 360,
+    "grade": "N",
+    "pulledAt": "2026-12-13T22:15:15.243Z"
   },
   "pulls": [
+    {
+      "id": 294,
+      "name": "loudred",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-13T22:15:15.243Z"
+    },
     {
       "id": 500,
       "name": "emboar",
@@ -118,18 +128,6 @@
       "totalStats": 281,
       "grade": "N",
       "pulledAt": "2026-12-08T13:41:33.154Z"
-    },
-    {
-      "id": 478,
-      "name": "froslass",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
-      "types": [
-        "ice",
-        "ghost"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-08T02:38:50.152Z"
     }
   ],
   "pokemon": {
@@ -1032,6 +1030,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T04:20:19.980Z",
       "lastPulledAt": "2026-09-21T04:20:19.980Z"
+    },
+    "294": {
+      "id": 294,
+      "name": "loudred",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/294.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-13T22:15:15.243Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T22:15:15.243Z",
+      "lastPulledAt": "2026-12-13T22:15:15.243Z"
     },
     "297": {
       "id": 297,
