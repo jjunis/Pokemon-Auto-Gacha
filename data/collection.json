@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 234,
-  "updatedAt": "2026-12-14T10:01:36.043Z",
+  "totalPulls": 235,
+  "updatedAt": "2026-12-15T07:35:22.112Z",
   "lastPull": {
-    "id": 290,
-    "name": "nincada",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png",
+    "id": 731,
+    "name": "pikipek",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
     "types": [
-      "bug",
-      "ground"
+      "normal",
+      "flying"
     ],
-    "totalStats": 266,
+    "totalStats": 265,
     "grade": "N",
-    "pulledAt": "2026-12-14T10:01:36.043Z"
+    "pulledAt": "2026-12-15T07:35:22.112Z"
   },
   "pulls": [
+    {
+      "id": 731,
+      "name": "pikipek",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-15T07:35:22.112Z"
+    },
     {
       "id": 290,
       "name": "nincada",
@@ -119,17 +131,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-09T11:51:18.629Z"
-    },
-    {
-      "id": 105,
-      "name": "marowak",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/105.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 425,
-      "grade": "R",
-      "pulledAt": "2026-12-09T00:22:25.062Z"
     }
   ],
   "pokemon": {
@@ -2377,6 +2378,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T17:12:40.175Z",
       "lastPulledAt": "2026-11-10T21:27:27.704Z"
+    },
+    "731": {
+      "id": 731,
+      "name": "pikipek",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-15T07:35:22.112Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-15T07:35:22.112Z",
+      "lastPulledAt": "2026-12-15T07:35:22.112Z"
     },
     "733": {
       "id": 733,
