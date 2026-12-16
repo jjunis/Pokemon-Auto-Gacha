@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 236,
-  "updatedAt": "2026-12-16T03:10:15.821Z",
+  "totalPulls": 237,
+  "updatedAt": "2026-12-16T14:35:32.511Z",
   "lastPull": {
-    "id": 998,
-    "name": "baxcalibur",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+    "id": 435,
+    "name": "skuntank",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/435.png",
     "types": [
-      "dragon",
-      "ice"
+      "poison",
+      "dark"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-16T03:10:15.821Z"
+    "totalStats": 479,
+    "grade": "R",
+    "pulledAt": "2026-12-16T14:35:32.511Z"
   },
   "pulls": [
+    {
+      "id": 435,
+      "name": "skuntank",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/435.png",
+      "types": [
+        "poison",
+        "dark"
+      ],
+      "totalStats": 479,
+      "grade": "R",
+      "pulledAt": "2026-12-16T14:35:32.511Z"
+    },
     {
       "id": 998,
       "name": "baxcalibur",
@@ -120,17 +132,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-10T17:19:15.608Z"
-    },
-    {
-      "id": 97,
-      "name": "hypno",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 483,
-      "grade": "R",
-      "pulledAt": "2026-12-10T02:32:06.059Z"
     }
   ],
   "pokemon": {
@@ -1429,10 +1430,10 @@
       "totalStats": 479,
       "grade": "R",
       "pulledAt": "2026-09-19T16:17:34.913Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T16:17:34.913Z",
-      "lastPulledAt": "2026-09-19T16:17:34.913Z"
+      "lastPulledAt": "2026-12-16T14:35:32.511Z"
     },
     "447": {
       "id": 447,
