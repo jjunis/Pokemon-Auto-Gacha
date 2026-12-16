@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 235,
-  "updatedAt": "2026-12-15T07:35:22.112Z",
+  "totalPulls": 236,
+  "updatedAt": "2026-12-16T03:10:15.821Z",
   "lastPull": {
-    "id": 731,
-    "name": "pikipek",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
+    "id": 998,
+    "name": "baxcalibur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
     "types": [
-      "normal",
-      "flying"
+      "dragon",
+      "ice"
     ],
-    "totalStats": 265,
-    "grade": "N",
-    "pulledAt": "2026-12-15T07:35:22.112Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-16T03:10:15.821Z"
   },
   "pulls": [
+    {
+      "id": 998,
+      "name": "baxcalibur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-16T03:10:15.821Z"
+    },
     {
       "id": 731,
       "name": "pikipek",
@@ -119,18 +131,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-12-10T02:32:06.059Z"
-    },
-    {
-      "id": 176,
-      "name": "togetic",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
-      "types": [
-        "fairy",
-        "flying"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-09T11:51:18.629Z"
     }
   ],
   "pokemon": {
@@ -3261,6 +3261,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-30T12:10:16.308Z",
       "lastPulledAt": "2026-11-30T12:10:16.308Z"
+    },
+    "998": {
+      "id": 998,
+      "name": "baxcalibur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-16T03:10:15.821Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T03:10:15.821Z",
+      "lastPulledAt": "2026-12-16T03:10:15.821Z"
     },
     "1000": {
       "id": 1000,
