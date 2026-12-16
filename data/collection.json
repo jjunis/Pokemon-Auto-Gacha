@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 237,
-  "updatedAt": "2026-12-16T14:35:32.511Z",
+  "totalPulls": 238,
+  "updatedAt": "2026-12-16T22:20:01.030Z",
   "lastPull": {
-    "id": 435,
-    "name": "skuntank",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/435.png",
+    "id": 817,
+    "name": "drizzile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png",
     "types": [
-      "poison",
-      "dark"
+      "water"
     ],
-    "totalStats": 479,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-16T14:35:32.511Z"
+    "pulledAt": "2026-12-16T22:20:01.030Z"
   },
   "pulls": [
+    {
+      "id": 817,
+      "name": "drizzile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-16T22:20:01.030Z"
+    },
     {
       "id": 435,
       "name": "skuntank",
@@ -120,18 +130,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-11T08:34:41.423Z"
-    },
-    {
-      "id": 747,
-      "name": "mareanie",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/747.png",
-      "types": [
-        "poison",
-        "water"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-10T17:19:15.608Z"
     }
   ],
   "pokemon": {
@@ -2693,6 +2691,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-13T07:15:09.528Z",
       "lastPulledAt": "2026-11-13T07:15:09.528Z"
+    },
+    "817": {
+      "id": 817,
+      "name": "drizzile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-16T22:20:01.030Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T22:20:01.030Z",
+      "lastPulledAt": "2026-12-16T22:20:01.030Z"
     },
     "819": {
       "id": 819,
