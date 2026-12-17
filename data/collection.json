@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 239,
-  "updatedAt": "2026-12-17T02:35:26.016Z",
+  "totalPulls": 240,
+  "updatedAt": "2026-12-17T08:50:55.789Z",
   "lastPull": {
-    "id": 891,
-    "name": "kubfu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+    "id": 335,
+    "name": "zangoose",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
     "types": [
-      "fighting"
+      "normal"
     ],
-    "totalStats": 385,
-    "grade": "N",
-    "pulledAt": "2026-12-17T02:35:26.016Z"
+    "totalStats": 458,
+    "grade": "R",
+    "pulledAt": "2026-12-17T08:50:55.789Z"
   },
   "pulls": [
+    {
+      "id": 335,
+      "name": "zangoose",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-17T08:50:55.789Z"
+    },
     {
       "id": 891,
       "name": "kubfu",
@@ -117,18 +128,6 @@
       "totalStats": 253,
       "grade": "N",
       "pulledAt": "2026-12-12T16:36:22.528Z"
-    },
-    {
-      "id": 1000,
-      "name": "gholdengo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
-      "types": [
-        "steel",
-        "ghost"
-      ],
-      "totalStats": 550,
-      "grade": "SR",
-      "pulledAt": "2026-12-12T01:53:05.309Z"
     }
   ],
   "pokemon": {
@@ -1169,6 +1168,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T16:11:27.226Z",
       "lastPulledAt": "2026-11-08T16:11:27.226Z"
+    },
+    "335": {
+      "id": 335,
+      "name": "zangoose",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-17T08:50:55.789Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T08:50:55.789Z",
+      "lastPulledAt": "2026-12-17T08:50:55.789Z"
     },
     "349": {
       "id": 349,
