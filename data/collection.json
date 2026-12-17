@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 240,
-  "updatedAt": "2026-12-17T08:50:55.789Z",
+  "totalPulls": 241,
+  "updatedAt": "2026-12-17T15:38:52.607Z",
   "lastPull": {
-    "id": 335,
-    "name": "zangoose",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+    "id": 750,
+    "name": "mudsdale",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png",
     "types": [
-      "normal"
+      "ground"
     ],
-    "totalStats": 458,
-    "grade": "R",
-    "pulledAt": "2026-12-17T08:50:55.789Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T15:38:52.607Z"
   },
   "pulls": [
+    {
+      "id": 750,
+      "name": "mudsdale",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T15:38:52.607Z"
+    },
     {
       "id": 335,
       "name": "zangoose",
@@ -117,17 +128,6 @@
       "totalStats": 528,
       "grade": "SR",
       "pulledAt": "2026-12-13T06:37:04.995Z"
-    },
-    {
-      "id": 734,
-      "name": "yungoos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/734.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 253,
-      "grade": "N",
-      "pulledAt": "2026-12-12T16:36:22.528Z"
     }
   ],
   "pokemon": {
@@ -2484,6 +2484,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-10T17:19:15.608Z",
       "lastPulledAt": "2026-12-10T17:19:15.608Z"
+    },
+    "750": {
+      "id": 750,
+      "name": "mudsdale",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T15:38:52.607Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T15:38:52.607Z",
+      "lastPulledAt": "2026-12-17T15:38:52.607Z"
     },
     "751": {
       "id": 751,
