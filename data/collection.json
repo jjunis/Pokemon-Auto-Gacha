@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 241,
-  "updatedAt": "2026-12-17T15:38:52.607Z",
+  "totalPulls": 242,
+  "updatedAt": "2026-12-17T19:58:42.911Z",
   "lastPull": {
-    "id": 750,
-    "name": "mudsdale",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png",
+    "id": 932,
+    "name": "nacli",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
     "types": [
-      "ground"
+      "rock"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-17T15:38:52.607Z"
+    "totalStats": 280,
+    "grade": "N",
+    "pulledAt": "2026-12-17T19:58:42.911Z"
   },
   "pulls": [
+    {
+      "id": 932,
+      "name": "nacli",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 280,
+      "grade": "N",
+      "pulledAt": "2026-12-17T19:58:42.911Z"
+    },
     {
       "id": 750,
       "name": "mudsdale",
@@ -116,18 +127,6 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-12-13T22:15:15.243Z"
-    },
-    {
-      "id": 500,
-      "name": "emboar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/500.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 528,
-      "grade": "SR",
-      "pulledAt": "2026-12-13T06:37:04.995Z"
     }
   ],
   "pokemon": {
@@ -3071,6 +3070,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-07T02:52:25.400Z",
       "lastPulledAt": "2026-12-07T02:52:25.400Z"
+    },
+    "932": {
+      "id": 932,
+      "name": "nacli",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 280,
+      "grade": "N",
+      "pulledAt": "2026-12-17T19:58:42.911Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T19:58:42.911Z",
+      "lastPulledAt": "2026-12-17T19:58:42.911Z"
     },
     "934": {
       "id": 934,
