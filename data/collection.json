@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 238,
-  "updatedAt": "2026-12-16T22:20:01.030Z",
+  "totalPulls": 239,
+  "updatedAt": "2026-12-17T02:35:26.016Z",
   "lastPull": {
-    "id": 817,
-    "name": "drizzile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png",
+    "id": 891,
+    "name": "kubfu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
     "types": [
-      "water"
+      "fighting"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-16T22:20:01.030Z"
+    "totalStats": 385,
+    "grade": "N",
+    "pulledAt": "2026-12-17T02:35:26.016Z"
   },
   "pulls": [
+    {
+      "id": 891,
+      "name": "kubfu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-17T02:35:26.016Z"
+    },
     {
       "id": 817,
       "name": "drizzile",
@@ -118,18 +129,6 @@
       "totalStats": 550,
       "grade": "SR",
       "pulledAt": "2026-12-12T01:53:05.309Z"
-    },
-    {
-      "id": 461,
-      "name": "weavile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
-      "types": [
-        "dark",
-        "ice"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-11T08:34:41.423Z"
     }
   ],
   "pokemon": {
@@ -2828,6 +2827,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T06:54:15.560Z",
       "lastPulledAt": "2026-11-01T06:54:15.560Z"
+    },
+    "891": {
+      "id": 891,
+      "name": "kubfu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-17T02:35:26.016Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T02:35:26.016Z",
+      "lastPulledAt": "2026-12-17T02:35:26.016Z"
     },
     "892": {
       "id": 892,
