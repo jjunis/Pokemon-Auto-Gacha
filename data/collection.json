@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 244,
-  "updatedAt": "2026-12-18T02:42:20.736Z",
+  "totalPulls": 245,
+  "updatedAt": "2026-12-18T08:52:58.487Z",
   "lastPull": {
-    "id": 485,
-    "name": "heatran",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
+    "id": 1013,
+    "name": "sinistcha",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png",
     "types": [
-      "fire",
-      "steel"
+      "grass",
+      "ghost"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-18T02:42:20.736Z"
+    "totalStats": 508,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T08:52:58.487Z"
   },
   "pulls": [
+    {
+      "id": 1013,
+      "name": "sinistcha",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 508,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T08:52:58.487Z"
+    },
     {
       "id": 485,
       "name": "heatran",
@@ -116,18 +128,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-16T03:10:15.821Z"
-    },
-    {
-      "id": 731,
-      "name": "pikipek",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/731.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 265,
-      "grade": "N",
-      "pulledAt": "2026-12-15T07:35:22.112Z"
     }
   ],
   "pokemon": {
@@ -3413,6 +3413,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-17T19:50:44.410Z",
       "lastPulledAt": "2026-11-17T19:50:44.410Z"
+    },
+    "1013": {
+      "id": 1013,
+      "name": "sinistcha",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 508,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T08:52:58.487Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T08:52:58.487Z",
+      "lastPulledAt": "2026-12-18T08:52:58.487Z"
     },
     "1017": {
       "id": 1017,
