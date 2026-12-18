@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 247,
-  "updatedAt": "2026-12-18T20:02:57.966Z",
+  "totalPulls": 248,
+  "updatedAt": "2026-12-18T23:38:12.975Z",
   "lastPull": {
-    "id": 800,
-    "name": "necrozma",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/800.png",
+    "id": 82,
+    "name": "magneton",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
     "types": [
-      "psychic"
+      "electric",
+      "steel"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-18T20:02:57.966Z"
+    "totalStats": 465,
+    "grade": "R",
+    "pulledAt": "2026-12-18T23:38:12.975Z"
   },
   "pulls": [
+    {
+      "id": 82,
+      "name": "magneton",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-18T23:38:12.975Z"
+    },
     {
       "id": 800,
       "name": "necrozma",
@@ -115,17 +128,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-17T02:35:26.016Z"
-    },
-    {
-      "id": 817,
-      "name": "drizzile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/817.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-16T22:20:01.030Z"
     }
   ],
   "pokemon": {
@@ -361,6 +363,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T20:31:00.680Z",
       "lastPulledAt": "2026-09-21T20:31:00.680Z"
+    },
+    "82": {
+      "id": 82,
+      "name": "magneton",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-18T23:38:12.975Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T23:38:12.975Z",
+      "lastPulledAt": "2026-12-18T23:38:12.975Z"
     },
     "84": {
       "id": 84,
