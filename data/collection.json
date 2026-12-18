@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 243,
-  "updatedAt": "2026-12-17T23:30:14.756Z",
+  "totalPulls": 244,
+  "updatedAt": "2026-12-18T02:42:20.736Z",
   "lastPull": {
-    "id": 136,
-    "name": "flareon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+    "id": 485,
+    "name": "heatran",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
     "types": [
-      "fire"
+      "fire",
+      "steel"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-17T23:30:14.756Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-18T02:42:20.736Z"
   },
   "pulls": [
+    {
+      "id": 485,
+      "name": "heatran",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-18T02:42:20.736Z"
+    },
     {
       "id": 136,
       "name": "flareon",
@@ -115,18 +128,6 @@
       "totalStats": 265,
       "grade": "N",
       "pulledAt": "2026-12-15T07:35:22.112Z"
-    },
-    {
-      "id": 290,
-      "name": "nincada",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png",
-      "types": [
-        "bug",
-        "ground"
-      ],
-      "totalStats": 266,
-      "grade": "N",
-      "pulledAt": "2026-12-14T10:01:36.043Z"
     }
   ],
   "pokemon": {
@@ -1612,10 +1613,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-11-11T22:39:49.585Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-11T22:39:49.585Z",
-      "lastPulledAt": "2026-11-11T22:39:49.585Z"
+      "lastPulledAt": "2026-12-18T02:42:20.736Z"
     },
     "487": {
       "id": 487,
