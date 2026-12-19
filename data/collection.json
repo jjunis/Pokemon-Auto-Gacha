@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 250,
-  "updatedAt": "2026-12-19T08:37:53.046Z",
+  "totalPulls": 251,
+  "updatedAt": "2026-12-19T14:38:53.531Z",
   "lastPull": {
-    "id": 924,
-    "name": "tandemaus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
+    "id": 812,
+    "name": "rillaboom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png",
     "types": [
-      "normal"
+      "grass"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-19T08:37:53.046Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T14:38:53.531Z"
   },
   "pulls": [
+    {
+      "id": 812,
+      "name": "rillaboom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T14:38:53.531Z"
+    },
     {
       "id": 924,
       "name": "tandemaus",
@@ -116,17 +127,6 @@
       "totalStats": 280,
       "grade": "N",
       "pulledAt": "2026-12-17T19:58:42.911Z"
-    },
-    {
-      "id": 750,
-      "name": "mudsdale",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/750.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T15:38:52.607Z"
     }
   ],
   "pokemon": {
@@ -2764,6 +2764,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-13T07:15:09.528Z",
       "lastPulledAt": "2026-11-13T07:15:09.528Z"
+    },
+    "812": {
+      "id": 812,
+      "name": "rillaboom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T14:38:53.531Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T14:38:53.531Z",
+      "lastPulledAt": "2026-12-19T14:38:53.531Z"
     },
     "817": {
       "id": 817,
