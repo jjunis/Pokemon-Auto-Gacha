@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 252,
-  "updatedAt": "2026-12-19T18:50:55.384Z",
+  "totalPulls": 253,
+  "updatedAt": "2026-12-19T21:54:30.809Z",
   "lastPull": {
-    "id": 944,
-    "name": "shroodle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
+    "id": 293,
+    "name": "whismur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
     "types": [
-      "poison",
       "normal"
     ],
-    "totalStats": 290,
+    "totalStats": 240,
     "grade": "N",
-    "pulledAt": "2026-12-19T18:50:55.384Z"
+    "pulledAt": "2026-12-19T21:54:30.809Z"
   },
   "pulls": [
+    {
+      "id": 293,
+      "name": "whismur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-19T21:54:30.809Z"
+    },
     {
       "id": 944,
       "name": "shroodle",
@@ -118,17 +128,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-18T02:42:20.736Z"
-    },
-    {
-      "id": 136,
-      "name": "flareon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T23:30:14.756Z"
     }
   ],
   "pokemon": {
@@ -1078,6 +1077,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T04:20:19.980Z",
       "lastPulledAt": "2026-09-21T04:20:19.980Z"
+    },
+    "293": {
+      "id": 293,
+      "name": "whismur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-19T21:54:30.809Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T21:54:30.809Z",
+      "lastPulledAt": "2026-12-19T21:54:30.809Z"
     },
     "294": {
       "id": 294,
