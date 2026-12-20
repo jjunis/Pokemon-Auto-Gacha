@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 254,
-  "updatedAt": "2026-12-20T00:31:13.774Z",
+  "totalPulls": 255,
+  "updatedAt": "2026-12-20T05:37:40.268Z",
   "lastPull": {
-    "id": 788,
-    "name": "tapu-fini",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+    "id": 736,
+    "name": "grubbin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
     "types": [
-      "water",
-      "fairy"
+      "bug"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T00:31:13.774Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-20T05:37:40.268Z"
   },
   "pulls": [
+    {
+      "id": 736,
+      "name": "grubbin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-20T05:37:40.268Z"
+    },
     {
       "id": 788,
       "name": "tapu-fini",
@@ -117,18 +127,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-18T15:37:35.860Z"
-    },
-    {
-      "id": 1013,
-      "name": "sinistcha",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png",
-      "types": [
-        "grass",
-        "ghost"
-      ],
-      "totalStats": 508,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T08:52:58.487Z"
     }
   ],
   "pokemon": {
@@ -2499,6 +2497,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T09:20:52.620Z",
       "lastPulledAt": "2026-11-08T09:20:52.620Z"
+    },
+    "736": {
+      "id": 736,
+      "name": "grubbin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-20T05:37:40.268Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T05:37:40.268Z",
+      "lastPulledAt": "2026-12-20T05:37:40.268Z"
     },
     "741": {
       "id": 741,
