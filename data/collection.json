@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 253,
-  "updatedAt": "2026-12-19T21:54:30.809Z",
+  "totalPulls": 254,
+  "updatedAt": "2026-12-20T00:31:13.774Z",
   "lastPull": {
-    "id": 293,
-    "name": "whismur",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
+    "id": 788,
+    "name": "tapu-fini",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
     "types": [
-      "normal"
+      "water",
+      "fairy"
     ],
-    "totalStats": 240,
-    "grade": "N",
-    "pulledAt": "2026-12-19T21:54:30.809Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T00:31:13.774Z"
   },
   "pulls": [
+    {
+      "id": 788,
+      "name": "tapu-fini",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T00:31:13.774Z"
+    },
     {
       "id": 293,
       "name": "whismur",
@@ -116,18 +129,6 @@
       "totalStats": 508,
       "grade": "SR",
       "pulledAt": "2026-12-18T08:52:58.487Z"
-    },
-    {
-      "id": 485,
-      "name": "heatran",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
-      "types": [
-        "fire",
-        "steel"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-18T02:42:20.736Z"
     }
   ],
   "pokemon": {
@@ -2687,6 +2688,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T13:44:11.638Z",
       "lastPulledAt": "2026-09-18T13:44:11.638Z"
+    },
+    "788": {
+      "id": 788,
+      "name": "tapu-fini",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T00:31:13.774Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T00:31:13.774Z",
+      "lastPulledAt": "2026-12-20T00:31:13.774Z"
     },
     "790": {
       "id": 790,
