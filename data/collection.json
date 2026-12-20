@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 255,
-  "updatedAt": "2026-12-20T05:37:40.268Z",
+  "totalPulls": 256,
+  "updatedAt": "2026-12-20T11:09:11.594Z",
   "lastPull": {
-    "id": 736,
-    "name": "grubbin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
+    "id": 472,
+    "name": "gliscor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/472.png",
     "types": [
-      "bug"
+      "ground",
+      "flying"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-20T05:37:40.268Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T11:09:11.594Z"
   },
   "pulls": [
+    {
+      "id": 472,
+      "name": "gliscor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/472.png",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T11:09:11.594Z"
+    },
     {
       "id": 736,
       "name": "grubbin",
@@ -115,18 +128,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-18T20:02:57.966Z"
-    },
-    {
-      "id": 1018,
-      "name": "archaludon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png",
-      "types": [
-        "steel",
-        "dragon"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-18T15:37:35.860Z"
     }
   ],
   "pokemon": {
@@ -1583,6 +1584,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T22:58:06.057Z",
       "lastPulledAt": "2026-09-19T22:58:06.057Z"
+    },
+    "472": {
+      "id": 472,
+      "name": "gliscor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/472.png",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T11:09:11.594Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T11:09:11.594Z",
+      "lastPulledAt": "2026-12-20T11:09:11.594Z"
     },
     "475": {
       "id": 475,
