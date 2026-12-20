@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 258,
-  "updatedAt": "2026-12-20T20:02:45.476Z",
+  "totalPulls": 259,
+  "updatedAt": "2026-12-20T23:27:36.933Z",
   "lastPull": {
-    "id": 1018,
-    "name": "archaludon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png",
+    "id": 420,
+    "name": "cherubi",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png",
     "types": [
-      "steel",
-      "dragon"
+      "grass"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-20T20:02:45.476Z"
+    "totalStats": 275,
+    "grade": "N",
+    "pulledAt": "2026-12-20T23:27:36.933Z"
   },
   "pulls": [
+    {
+      "id": 420,
+      "name": "cherubi",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-12-20T23:27:36.933Z"
+    },
     {
       "id": 1018,
       "name": "archaludon",
@@ -117,17 +127,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-19T08:37:53.046Z"
-    },
-    {
-      "id": 132,
-      "name": "ditto",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/132.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 288,
-      "grade": "N",
-      "pulledAt": "2026-12-19T02:40:03.034Z"
     }
   ],
   "pokemon": {
@@ -1444,6 +1443,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T17:43:08.881Z",
       "lastPulledAt": "2026-09-20T17:43:08.881Z"
+    },
+    "420": {
+      "id": 420,
+      "name": "cherubi",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-12-20T23:27:36.933Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T23:27:36.933Z",
+      "lastPulledAt": "2026-12-20T23:27:36.933Z"
     },
     "427": {
       "id": 427,
