@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 261,
-  "updatedAt": "2026-12-21T09:37:47.976Z",
+  "totalPulls": 262,
+  "updatedAt": "2026-12-21T19:27:08.712Z",
   "lastPull": {
-    "id": 163,
-    "name": "hoothoot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png",
+    "id": 727,
+    "name": "incineroar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png",
     "types": [
-      "normal",
-      "flying"
+      "fire",
+      "dark"
     ],
-    "totalStats": 262,
-    "grade": "N",
-    "pulledAt": "2026-12-21T09:37:47.976Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-21T19:27:08.712Z"
   },
   "pulls": [
+    {
+      "id": 727,
+      "name": "incineroar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png",
+      "types": [
+        "fire",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-21T19:27:08.712Z"
+    },
     {
       "id": 163,
       "name": "hoothoot",
@@ -117,18 +129,6 @@
       "totalStats": 240,
       "grade": "N",
       "pulledAt": "2026-12-19T21:54:30.809Z"
-    },
-    {
-      "id": 944,
-      "name": "shroodle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
-      "types": [
-        "poison",
-        "normal"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-12-19T18:50:55.384Z"
     }
   ],
   "pokemon": {
@@ -2469,6 +2469,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T15:00:28.886Z",
       "lastPulledAt": "2026-11-14T15:00:28.886Z"
+    },
+    "727": {
+      "id": 727,
+      "name": "incineroar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png",
+      "types": [
+        "fire",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-21T19:27:08.712Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T19:27:08.712Z",
+      "lastPulledAt": "2026-12-21T19:27:08.712Z"
     },
     "729": {
       "id": 729,
