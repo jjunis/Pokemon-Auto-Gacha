@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 259,
-  "updatedAt": "2026-12-20T23:27:36.933Z",
+  "totalPulls": 260,
+  "updatedAt": "2026-12-21T02:31:36.141Z",
   "lastPull": {
-    "id": 420,
-    "name": "cherubi",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png",
+    "id": 968,
+    "name": "orthworm",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png",
     "types": [
-      "grass"
+      "steel"
     ],
-    "totalStats": 275,
-    "grade": "N",
-    "pulledAt": "2026-12-20T23:27:36.933Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-21T02:31:36.141Z"
   },
   "pulls": [
+    {
+      "id": 968,
+      "name": "orthworm",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png",
+      "types": [
+        "steel"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-21T02:31:36.141Z"
+    },
     {
       "id": 420,
       "name": "cherubi",
@@ -116,17 +127,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-19T14:38:53.531Z"
-    },
-    {
-      "id": 924,
-      "name": "tandemaus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-19T08:37:53.046Z"
     }
   ],
   "pokemon": {
@@ -3423,6 +3423,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T23:06:48.363Z",
       "lastPulledAt": "2026-11-07T23:06:48.363Z"
+    },
+    "968": {
+      "id": 968,
+      "name": "orthworm",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png",
+      "types": [
+        "steel"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-21T02:31:36.141Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T02:31:36.141Z",
+      "lastPulledAt": "2026-12-21T02:31:36.141Z"
     },
     "972": {
       "id": 972,
