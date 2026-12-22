@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 263,
-  "updatedAt": "2026-12-22T01:45:18.855Z",
+  "totalPulls": 264,
+  "updatedAt": "2026-12-22T08:01:21.685Z",
   "lastPull": {
-    "id": 217,
-    "name": "ursaring",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+    "id": 650,
+    "name": "chespin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
     "types": [
-      "normal"
+      "grass"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-22T01:45:18.855Z"
+    "totalStats": 313,
+    "grade": "N",
+    "pulledAt": "2026-12-22T08:01:21.685Z"
   },
   "pulls": [
+    {
+      "id": 650,
+      "name": "chespin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 313,
+      "grade": "N",
+      "pulledAt": "2026-12-22T08:01:21.685Z"
+    },
     {
       "id": 217,
       "name": "ursaring",
@@ -116,18 +127,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-20T05:37:40.268Z"
-    },
-    {
-      "id": 788,
-      "name": "tapu-fini",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T00:31:13.774Z"
     }
   ],
   "pokemon": {
@@ -2266,6 +2265,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T17:56:20.834Z",
       "lastPulledAt": "2026-11-06T17:56:20.834Z"
+    },
+    "650": {
+      "id": 650,
+      "name": "chespin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 313,
+      "grade": "N",
+      "pulledAt": "2026-12-22T08:01:21.685Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T08:01:21.685Z",
+      "lastPulledAt": "2026-12-22T08:01:21.685Z"
     },
     "653": {
       "id": 653,
