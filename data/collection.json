@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 262,
-  "updatedAt": "2026-12-21T19:27:08.712Z",
+  "totalPulls": 263,
+  "updatedAt": "2026-12-22T01:45:18.855Z",
   "lastPull": {
-    "id": 727,
-    "name": "incineroar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png",
+    "id": 217,
+    "name": "ursaring",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
     "types": [
-      "fire",
-      "dark"
+      "normal"
     ],
-    "totalStats": 530,
+    "totalStats": 500,
     "grade": "SR",
-    "pulledAt": "2026-12-21T19:27:08.712Z"
+    "pulledAt": "2026-12-22T01:45:18.855Z"
   },
   "pulls": [
+    {
+      "id": 217,
+      "name": "ursaring",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T01:45:18.855Z"
+    },
     {
       "id": 727,
       "name": "incineroar",
@@ -118,17 +128,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-20T00:31:13.774Z"
-    },
-    {
-      "id": 293,
-      "name": "whismur",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 240,
-      "grade": "N",
-      "pulledAt": "2026-12-19T21:54:30.809Z"
     }
   ],
   "pokemon": {
@@ -778,10 +777,10 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-11-29T20:52:36.717Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-29T20:52:36.717Z",
-      "lastPulledAt": "2026-11-29T20:52:36.717Z"
+      "lastPulledAt": "2026-12-22T01:45:18.855Z"
     },
     "218": {
       "id": 218,
