@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 264,
-  "updatedAt": "2026-12-22T08:01:21.685Z",
+  "totalPulls": 265,
+  "updatedAt": "2026-12-22T15:49:26.615Z",
   "lastPull": {
-    "id": 650,
-    "name": "chespin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+    "id": 416,
+    "name": "vespiquen",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png",
     "types": [
-      "grass"
+      "bug",
+      "flying"
     ],
-    "totalStats": 313,
-    "grade": "N",
-    "pulledAt": "2026-12-22T08:01:21.685Z"
+    "totalStats": 474,
+    "grade": "R",
+    "pulledAt": "2026-12-22T15:49:26.615Z"
   },
   "pulls": [
+    {
+      "id": 416,
+      "name": "vespiquen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 474,
+      "grade": "R",
+      "pulledAt": "2026-12-22T15:49:26.615Z"
+    },
     {
       "id": 650,
       "name": "chespin",
@@ -116,17 +129,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-20T11:09:11.594Z"
-    },
-    {
-      "id": 736,
-      "name": "grubbin",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-20T05:37:40.268Z"
     }
   ],
   "pokemon": {
@@ -1459,6 +1461,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T17:43:08.881Z",
       "lastPulledAt": "2026-09-20T17:43:08.881Z"
+    },
+    "416": {
+      "id": 416,
+      "name": "vespiquen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 474,
+      "grade": "R",
+      "pulledAt": "2026-12-22T15:49:26.615Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T15:49:26.615Z",
+      "lastPulledAt": "2026-12-22T15:49:26.615Z"
     },
     "420": {
       "id": 420,
