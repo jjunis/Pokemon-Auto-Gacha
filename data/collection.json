@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 268,
-  "updatedAt": "2026-12-23T07:24:00.520Z",
+  "totalPulls": 269,
+  "updatedAt": "2026-12-23T15:04:48.163Z",
   "lastPull": {
-    "id": 15,
-    "name": "beedrill",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+    "id": 336,
+    "name": "seviper",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
     "types": [
-      "bug",
       "poison"
     ],
-    "totalStats": 395,
-    "grade": "N",
-    "pulledAt": "2026-12-23T07:24:00.520Z"
+    "totalStats": 458,
+    "grade": "R",
+    "pulledAt": "2026-12-23T15:04:48.163Z"
   },
   "pulls": [
+    {
+      "id": 336,
+      "name": "seviper",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-23T15:04:48.163Z"
+    },
     {
       "id": 15,
       "name": "beedrill",
@@ -119,17 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-21T02:31:36.141Z"
-    },
-    {
-      "id": 420,
-      "name": "cherubi",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 275,
-      "grade": "N",
-      "pulledAt": "2026-12-20T23:27:36.933Z"
     }
   ],
   "pokemon": {
@@ -1295,6 +1294,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T08:50:55.789Z",
       "lastPulledAt": "2026-12-17T08:50:55.789Z"
+    },
+    "336": {
+      "id": 336,
+      "name": "seviper",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-23T15:04:48.163Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T15:04:48.163Z",
+      "lastPulledAt": "2026-12-23T15:04:48.163Z"
     },
     "349": {
       "id": 349,
