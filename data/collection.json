@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 269,
-  "updatedAt": "2026-12-23T15:04:48.163Z",
+  "totalPulls": 270,
+  "updatedAt": "2026-12-23T20:37:26.669Z",
   "lastPull": {
-    "id": 336,
-    "name": "seviper",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+    "id": 661,
+    "name": "fletchling",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png",
     "types": [
-      "poison"
+      "normal",
+      "flying"
     ],
-    "totalStats": 458,
-    "grade": "R",
-    "pulledAt": "2026-12-23T15:04:48.163Z"
+    "totalStats": 278,
+    "grade": "N",
+    "pulledAt": "2026-12-23T20:37:26.669Z"
   },
   "pulls": [
+    {
+      "id": 661,
+      "name": "fletchling",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 278,
+      "grade": "N",
+      "pulledAt": "2026-12-23T20:37:26.669Z"
+    },
     {
       "id": 336,
       "name": "seviper",
@@ -118,17 +131,6 @@
       "totalStats": 262,
       "grade": "N",
       "pulledAt": "2026-12-21T09:37:47.976Z"
-    },
-    {
-      "id": 968,
-      "name": "orthworm",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png",
-      "types": [
-        "steel"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-21T02:31:36.141Z"
     }
   ],
   "pokemon": {
@@ -2388,10 +2390,10 @@
       "totalStats": 278,
       "grade": "N",
       "pulledAt": "2026-09-24T01:20:09.244Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T01:20:09.244Z",
-      "lastPulledAt": "2026-09-24T01:20:09.244Z"
+      "lastPulledAt": "2026-12-23T20:37:26.669Z"
     },
     "664": {
       "id": 664,
