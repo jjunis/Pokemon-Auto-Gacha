@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 267,
-  "updatedAt": "2026-12-23T01:18:29.624Z",
+  "totalPulls": 268,
+  "updatedAt": "2026-12-23T07:24:00.520Z",
   "lastPull": {
-    "id": 165,
-    "name": "ledyba",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
+    "id": 15,
+    "name": "beedrill",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
     "types": [
       "bug",
-      "flying"
+      "poison"
     ],
-    "totalStats": 265,
+    "totalStats": 395,
     "grade": "N",
-    "pulledAt": "2026-12-23T01:18:29.624Z"
+    "pulledAt": "2026-12-23T07:24:00.520Z"
   },
   "pulls": [
+    {
+      "id": 15,
+      "name": "beedrill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-23T07:24:00.520Z"
+    },
     {
       "id": 165,
       "name": "ledyba",
@@ -118,18 +130,6 @@
       "totalStats": 275,
       "grade": "N",
       "pulledAt": "2026-12-20T23:27:36.933Z"
-    },
-    {
-      "id": 1018,
-      "name": "archaludon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png",
-      "types": [
-        "steel",
-        "dragon"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-20T20:02:45.476Z"
     }
   ],
   "pokemon": {
@@ -178,6 +178,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-24T21:08:04.309Z",
       "lastPulledAt": "2026-11-24T21:08:04.309Z"
+    },
+    "15": {
+      "id": 15,
+      "name": "beedrill",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-23T07:24:00.520Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T07:24:00.520Z",
+      "lastPulledAt": "2026-12-23T07:24:00.520Z"
     },
     "27": {
       "id": 27,
