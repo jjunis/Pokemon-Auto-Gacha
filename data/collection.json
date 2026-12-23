@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 266,
-  "updatedAt": "2026-12-22T21:06:04.393Z",
+  "totalPulls": 267,
+  "updatedAt": "2026-12-23T01:18:29.624Z",
   "lastPull": {
-    "id": 138,
-    "name": "omanyte",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
+    "id": 165,
+    "name": "ledyba",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
     "types": [
-      "rock",
-      "water"
+      "bug",
+      "flying"
     ],
-    "totalStats": 355,
+    "totalStats": 265,
     "grade": "N",
-    "pulledAt": "2026-12-22T21:06:04.393Z"
+    "pulledAt": "2026-12-23T01:18:29.624Z"
   },
   "pulls": [
+    {
+      "id": 165,
+      "name": "ledyba",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-23T01:18:29.624Z"
+    },
     {
       "id": 138,
       "name": "omanyte",
@@ -118,17 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-20T20:02:45.476Z"
-    },
-    {
-      "id": 326,
-      "name": "grumpig",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-20T16:08:31.114Z"
     }
   ],
   "pokemon": {
@@ -639,6 +640,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-21T09:37:47.976Z",
       "lastPulledAt": "2026-12-21T09:37:47.976Z"
+    },
+    "165": {
+      "id": 165,
+      "name": "ledyba",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-23T01:18:29.624Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T01:18:29.624Z",
+      "lastPulledAt": "2026-12-23T01:18:29.624Z"
     },
     "168": {
       "id": 168,
