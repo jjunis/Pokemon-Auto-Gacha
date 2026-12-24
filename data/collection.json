@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 271,
-  "updatedAt": "2026-12-24T00:48:29.173Z",
+  "totalPulls": 272,
+  "updatedAt": "2026-12-24T06:50:14.422Z",
   "lastPull": {
-    "id": 279,
-    "name": "pelipper",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
+    "id": 359,
+    "name": "absol",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
     "types": [
-      "water",
-      "flying"
+      "dark"
     ],
-    "totalStats": 440,
+    "totalStats": 465,
     "grade": "R",
-    "pulledAt": "2026-12-24T00:48:29.173Z"
+    "pulledAt": "2026-12-24T06:50:14.422Z"
   },
   "pulls": [
+    {
+      "id": 359,
+      "name": "absol",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-24T06:50:14.422Z"
+    },
     {
       "id": 279,
       "name": "pelipper",
@@ -119,18 +129,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-22T01:45:18.855Z"
-    },
-    {
-      "id": 727,
-      "name": "incineroar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png",
-      "types": [
-        "fire",
-        "dark"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-21T19:27:08.712Z"
     }
   ],
   "pokemon": {
@@ -1372,6 +1370,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T10:49:15.804Z",
       "lastPulledAt": "2026-09-27T10:49:15.804Z"
+    },
+    "359": {
+      "id": 359,
+      "name": "absol",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-24T06:50:14.422Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T06:50:14.422Z",
+      "lastPulledAt": "2026-12-24T06:50:14.422Z"
     },
     "362": {
       "id": 362,
