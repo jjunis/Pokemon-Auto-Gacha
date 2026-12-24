@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 270,
-  "updatedAt": "2026-12-23T20:37:26.669Z",
+  "totalPulls": 271,
+  "updatedAt": "2026-12-24T00:48:29.173Z",
   "lastPull": {
-    "id": 661,
-    "name": "fletchling",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png",
+    "id": 279,
+    "name": "pelipper",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
     "types": [
-      "normal",
+      "water",
       "flying"
     ],
-    "totalStats": 278,
-    "grade": "N",
-    "pulledAt": "2026-12-23T20:37:26.669Z"
+    "totalStats": 440,
+    "grade": "R",
+    "pulledAt": "2026-12-24T00:48:29.173Z"
   },
   "pulls": [
+    {
+      "id": 279,
+      "name": "pelipper",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 440,
+      "grade": "R",
+      "pulledAt": "2026-12-24T00:48:29.173Z"
+    },
     {
       "id": 661,
       "name": "fletchling",
@@ -119,18 +131,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-21T19:27:08.712Z"
-    },
-    {
-      "id": 163,
-      "name": "hoothoot",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 262,
-      "grade": "N",
-      "pulledAt": "2026-12-21T09:37:47.976Z"
     }
   ],
   "pokemon": {
@@ -1096,6 +1096,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T01:30:26.836Z",
       "lastPulledAt": "2026-09-23T01:30:26.836Z"
+    },
+    "279": {
+      "id": 279,
+      "name": "pelipper",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 440,
+      "grade": "R",
+      "pulledAt": "2026-12-24T00:48:29.173Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T00:48:29.173Z",
+      "lastPulledAt": "2026-12-24T00:48:29.173Z"
     },
     "280": {
       "id": 280,
