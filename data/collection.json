@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 273,
-  "updatedAt": "2026-12-24T14:40:24.343Z",
+  "totalPulls": 274,
+  "updatedAt": "2026-12-24T20:18:55.305Z",
   "lastPull": {
-    "id": 939,
-    "name": "bellibolt",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
+    "id": 205,
+    "name": "forretress",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png",
     "types": [
-      "electric"
+      "bug",
+      "steel"
     ],
-    "totalStats": 495,
+    "totalStats": 465,
     "grade": "R",
-    "pulledAt": "2026-12-24T14:40:24.343Z"
+    "pulledAt": "2026-12-24T20:18:55.305Z"
   },
   "pulls": [
+    {
+      "id": 205,
+      "name": "forretress",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-24T20:18:55.305Z"
+    },
     {
       "id": 939,
       "name": "bellibolt",
@@ -118,17 +131,6 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-12-22T15:49:26.615Z"
-    },
-    {
-      "id": 650,
-      "name": "chespin",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 313,
-      "grade": "N",
-      "pulledAt": "2026-12-22T08:01:21.685Z"
     }
   ],
   "pokemon": {
@@ -783,6 +785,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T03:14:44.500Z",
       "lastPulledAt": "2026-11-28T22:56:39.658Z"
+    },
+    "205": {
+      "id": 205,
+      "name": "forretress",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-24T20:18:55.305Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T20:18:55.305Z",
+      "lastPulledAt": "2026-12-24T20:18:55.305Z"
     },
     "212": {
       "id": 212,
