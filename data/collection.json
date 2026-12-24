@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 272,
-  "updatedAt": "2026-12-24T06:50:14.422Z",
+  "totalPulls": 273,
+  "updatedAt": "2026-12-24T14:40:24.343Z",
   "lastPull": {
-    "id": 359,
-    "name": "absol",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+    "id": 939,
+    "name": "bellibolt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
     "types": [
-      "dark"
+      "electric"
     ],
-    "totalStats": 465,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-24T06:50:14.422Z"
+    "pulledAt": "2026-12-24T14:40:24.343Z"
   },
   "pulls": [
+    {
+      "id": 939,
+      "name": "bellibolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-24T14:40:24.343Z"
+    },
     {
       "id": 359,
       "name": "absol",
@@ -118,17 +129,6 @@
       "totalStats": 313,
       "grade": "N",
       "pulledAt": "2026-12-22T08:01:21.685Z"
-    },
-    {
-      "id": 217,
-      "name": "ursaring",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/217.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T01:45:18.855Z"
     }
   ],
   "pokemon": {
@@ -3453,10 +3453,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-09-25T06:42:06.953Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T06:42:06.953Z",
-      "lastPulledAt": "2026-12-03T17:28:46.227Z"
+      "lastPulledAt": "2026-12-24T14:40:24.343Z"
     },
     "943": {
       "id": 943,
