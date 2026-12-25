@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 276,
-  "updatedAt": "2026-12-25T06:45:37.950Z",
+  "totalPulls": 277,
+  "updatedAt": "2026-12-25T14:20:40.298Z",
   "lastPull": {
-    "id": 39,
-    "name": "jigglypuff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+    "id": 279,
+    "name": "pelipper",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
     "types": [
-      "normal",
-      "fairy"
+      "water",
+      "flying"
     ],
-    "totalStats": 270,
-    "grade": "N",
-    "pulledAt": "2026-12-25T06:45:37.950Z"
+    "totalStats": 440,
+    "grade": "R",
+    "pulledAt": "2026-12-25T14:20:40.298Z"
   },
   "pulls": [
+    {
+      "id": 279,
+      "name": "pelipper",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 440,
+      "grade": "R",
+      "pulledAt": "2026-12-25T14:20:40.298Z"
+    },
     {
       "id": 39,
       "name": "jigglypuff",
@@ -118,18 +130,6 @@
       "totalStats": 395,
       "grade": "N",
       "pulledAt": "2026-12-23T07:24:00.520Z"
-    },
-    {
-      "id": 165,
-      "name": "ledyba",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/165.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 265,
-      "grade": "N",
-      "pulledAt": "2026-12-23T01:18:29.624Z"
     }
   ],
   "pokemon": {
@@ -1139,10 +1139,10 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-12-24T00:48:29.173Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-24T00:48:29.173Z",
-      "lastPulledAt": "2026-12-24T00:48:29.173Z"
+      "lastPulledAt": "2026-12-25T14:20:40.298Z"
     },
     "280": {
       "id": 280,
