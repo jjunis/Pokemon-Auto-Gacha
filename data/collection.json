@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 275,
-  "updatedAt": "2026-12-25T00:24:10.784Z",
+  "totalPulls": 276,
+  "updatedAt": "2026-12-25T06:45:37.950Z",
   "lastPull": {
-    "id": 289,
-    "name": "slaking",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png",
+    "id": 39,
+    "name": "jigglypuff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
     "types": [
-      "normal"
+      "normal",
+      "fairy"
     ],
-    "totalStats": 670,
-    "grade": "SSR",
-    "pulledAt": "2026-12-25T00:24:10.784Z"
+    "totalStats": 270,
+    "grade": "N",
+    "pulledAt": "2026-12-25T06:45:37.950Z"
   },
   "pulls": [
+    {
+      "id": 39,
+      "name": "jigglypuff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-25T06:45:37.950Z"
+    },
     {
       "id": 289,
       "name": "slaking",
@@ -117,18 +130,6 @@
       "totalStats": 265,
       "grade": "N",
       "pulledAt": "2026-12-23T01:18:29.624Z"
-    },
-    {
-      "id": 138,
-      "name": "omanyte",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
-      "types": [
-        "rock",
-        "water"
-      ],
-      "totalStats": 355,
-      "grade": "N",
-      "pulledAt": "2026-12-22T21:06:04.393Z"
     }
   ],
   "pokemon": {
@@ -240,6 +241,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T01:50:46.965Z",
       "lastPulledAt": "2026-09-22T01:50:46.965Z"
+    },
+    "39": {
+      "id": 39,
+      "name": "jigglypuff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-25T06:45:37.950Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T06:45:37.950Z",
+      "lastPulledAt": "2026-12-25T06:45:37.950Z"
     },
     "43": {
       "id": 43,
