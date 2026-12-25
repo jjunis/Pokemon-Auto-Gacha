@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 277,
-  "updatedAt": "2026-12-25T14:20:40.298Z",
+  "totalPulls": 278,
+  "updatedAt": "2026-12-25T20:00:22.900Z",
   "lastPull": {
-    "id": 279,
-    "name": "pelipper",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/279.png",
+    "id": 178,
+    "name": "xatu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
     "types": [
-      "water",
+      "psychic",
       "flying"
     ],
-    "totalStats": 440,
+    "totalStats": 470,
     "grade": "R",
-    "pulledAt": "2026-12-25T14:20:40.298Z"
+    "pulledAt": "2026-12-25T20:00:22.900Z"
   },
   "pulls": [
+    {
+      "id": 178,
+      "name": "xatu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-25T20:00:22.900Z"
+    },
     {
       "id": 279,
       "name": "pelipper",
@@ -118,18 +130,6 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-12-23T15:04:48.163Z"
-    },
-    {
-      "id": 15,
-      "name": "beedrill",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 395,
-      "grade": "N",
-      "pulledAt": "2026-12-23T07:24:00.520Z"
     }
   ],
   "pokemon": {
@@ -720,6 +720,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-09T11:51:18.629Z",
       "lastPulledAt": "2026-12-09T11:51:18.629Z"
+    },
+    "178": {
+      "id": 178,
+      "name": "xatu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-25T20:00:22.900Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T20:00:22.900Z",
+      "lastPulledAt": "2026-12-25T20:00:22.900Z"
     },
     "184": {
       "id": 184,
