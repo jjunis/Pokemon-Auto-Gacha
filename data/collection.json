@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 274,
-  "updatedAt": "2026-12-24T20:18:55.305Z",
+  "totalPulls": 275,
+  "updatedAt": "2026-12-25T00:24:10.784Z",
   "lastPull": {
-    "id": 205,
-    "name": "forretress",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png",
+    "id": 289,
+    "name": "slaking",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png",
     "types": [
-      "bug",
-      "steel"
+      "normal"
     ],
-    "totalStats": 465,
-    "grade": "R",
-    "pulledAt": "2026-12-24T20:18:55.305Z"
+    "totalStats": 670,
+    "grade": "SSR",
+    "pulledAt": "2026-12-25T00:24:10.784Z"
   },
   "pulls": [
+    {
+      "id": 289,
+      "name": "slaking",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-25T00:24:10.784Z"
+    },
     {
       "id": 205,
       "name": "forretress",
@@ -119,18 +129,6 @@
       "totalStats": 355,
       "grade": "N",
       "pulledAt": "2026-12-22T21:06:04.393Z"
-    },
-    {
-      "id": 416,
-      "name": "vespiquen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/416.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 474,
-      "grade": "R",
-      "pulledAt": "2026-12-22T15:49:26.615Z"
     }
   ],
   "pokemon": {
@@ -1144,6 +1142,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T03:49:32.857Z",
       "lastPulledAt": "2026-11-23T03:49:32.857Z"
+    },
+    "289": {
+      "id": 289,
+      "name": "slaking",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/289.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-25T00:24:10.784Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T00:24:10.784Z",
+      "lastPulledAt": "2026-12-25T00:24:10.784Z"
     },
     "290": {
       "id": 290,
