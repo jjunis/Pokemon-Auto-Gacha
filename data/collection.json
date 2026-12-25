@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 278,
-  "updatedAt": "2026-12-25T20:00:22.900Z",
+  "totalPulls": 279,
+  "updatedAt": "2026-12-25T23:54:37.831Z",
   "lastPull": {
-    "id": 178,
-    "name": "xatu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
+    "id": 1003,
+    "name": "ting-lu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
     "types": [
-      "psychic",
-      "flying"
+      "dark",
+      "ground"
     ],
-    "totalStats": 470,
-    "grade": "R",
-    "pulledAt": "2026-12-25T20:00:22.900Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-25T23:54:37.831Z"
   },
   "pulls": [
+    {
+      "id": 1003,
+      "name": "ting-lu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
+      "types": [
+        "dark",
+        "ground"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T23:54:37.831Z"
+    },
     {
       "id": 178,
       "name": "xatu",
@@ -119,17 +131,6 @@
       "totalStats": 278,
       "grade": "N",
       "pulledAt": "2026-12-23T20:37:26.669Z"
-    },
-    {
-      "id": 336,
-      "name": "seviper",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 458,
-      "grade": "R",
-      "pulledAt": "2026-12-23T15:04:48.163Z"
     }
   ],
   "pokemon": {
@@ -3787,6 +3788,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-30T22:40:40.491Z",
       "lastPulledAt": "2026-10-30T22:40:40.491Z"
+    },
+    "1003": {
+      "id": 1003,
+      "name": "ting-lu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
+      "types": [
+        "dark",
+        "ground"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T23:54:37.831Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T23:54:37.831Z",
+      "lastPulledAt": "2026-12-25T23:54:37.831Z"
     },
     "1004": {
       "id": 1004,
