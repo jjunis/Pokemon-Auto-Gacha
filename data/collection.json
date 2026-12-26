@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 279,
-  "updatedAt": "2026-12-25T23:54:37.831Z",
+  "totalPulls": 280,
+  "updatedAt": "2026-12-26T04:52:57.990Z",
   "lastPull": {
-    "id": 1003,
-    "name": "ting-lu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
+    "id": 456,
+    "name": "finneon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png",
     "types": [
-      "dark",
-      "ground"
+      "water"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-25T23:54:37.831Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-26T04:52:57.990Z"
   },
   "pulls": [
+    {
+      "id": 456,
+      "name": "finneon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-26T04:52:57.990Z"
+    },
     {
       "id": 1003,
       "name": "ting-lu",
@@ -119,18 +129,6 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-12-24T00:48:29.173Z"
-    },
-    {
-      "id": 661,
-      "name": "fletchling",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/661.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 278,
-      "grade": "N",
-      "pulledAt": "2026-12-23T20:37:26.669Z"
     }
   ],
   "pokemon": {
@@ -1728,6 +1726,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T13:41:04.361Z",
       "lastPulledAt": "2026-12-06T13:41:04.361Z"
+    },
+    "456": {
+      "id": 456,
+      "name": "finneon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-26T04:52:57.990Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T04:52:57.990Z",
+      "lastPulledAt": "2026-12-26T04:52:57.990Z"
     },
     "461": {
       "id": 461,
