@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 281,
-  "updatedAt": "2026-12-26T11:28:38.443Z",
+  "totalPulls": 282,
+  "updatedAt": "2026-12-26T16:57:20.747Z",
   "lastPull": {
-    "id": 823,
-    "name": "corviknight",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png",
+    "id": 218,
+    "name": "slugma",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png",
     "types": [
-      "flying",
-      "steel"
+      "fire"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-26T11:28:38.443Z"
+    "totalStats": 250,
+    "grade": "N",
+    "pulledAt": "2026-12-26T16:57:20.747Z"
   },
   "pulls": [
+    {
+      "id": 218,
+      "name": "slugma",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-26T16:57:20.747Z"
+    },
     {
       "id": 823,
       "name": "corviknight",
@@ -119,17 +129,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-24T14:40:24.343Z"
-    },
-    {
-      "id": 359,
-      "name": "absol",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-24T06:50:14.422Z"
     }
   ],
   "pokemon": {
@@ -890,10 +889,10 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-09-25T01:44:33.862Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T01:44:33.862Z",
-      "lastPulledAt": "2026-11-22T02:30:59.915Z"
+      "lastPulledAt": "2026-12-26T16:57:20.747Z"
     },
     "223": {
       "id": 223,
