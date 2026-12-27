@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 287,
-  "updatedAt": "2026-12-27T18:03:59.220Z",
+  "totalPulls": 288,
+  "updatedAt": "2026-12-27T22:08:53.220Z",
   "lastPull": {
-    "id": 520,
-    "name": "tranquill",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
+    "id": 589,
+    "name": "escavalier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
     "types": [
-      "normal",
-      "flying"
+      "bug",
+      "steel"
     ],
-    "totalStats": 358,
-    "grade": "N",
-    "pulledAt": "2026-12-27T18:03:59.220Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-27T22:08:53.220Z"
   },
   "pulls": [
+    {
+      "id": 589,
+      "name": "escavalier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-27T22:08:53.220Z"
+    },
     {
       "id": 520,
       "name": "tranquill",
@@ -118,18 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-25T23:54:37.831Z"
-    },
-    {
-      "id": 178,
-      "name": "xatu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/178.png",
-      "types": [
-        "psychic",
-        "flying"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-25T20:00:22.900Z"
     }
   ],
   "pokemon": {
@@ -2348,6 +2348,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T01:32:39.845Z",
       "lastPulledAt": "2026-09-30T01:32:39.845Z"
+    },
+    "589": {
+      "id": 589,
+      "name": "escavalier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-27T22:08:53.220Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T22:08:53.220Z",
+      "lastPulledAt": "2026-12-27T22:08:53.220Z"
     },
     "594": {
       "id": 594,
