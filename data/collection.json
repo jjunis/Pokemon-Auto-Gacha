@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 283,
-  "updatedAt": "2026-12-26T20:42:42.324Z",
+  "totalPulls": 284,
+  "updatedAt": "2026-12-27T00:09:39.665Z",
   "lastPull": {
-    "id": 415,
-    "name": "combee",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/415.png",
+    "id": 378,
+    "name": "regice",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png",
     "types": [
-      "bug",
-      "flying"
+      "ice"
     ],
-    "totalStats": 244,
-    "grade": "N",
-    "pulledAt": "2026-12-26T20:42:42.324Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-27T00:09:39.665Z"
   },
   "pulls": [
+    {
+      "id": 378,
+      "name": "regice",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T00:09:39.665Z"
+    },
     {
       "id": 415,
       "name": "combee",
@@ -119,18 +129,6 @@
       "totalStats": 670,
       "grade": "SSR",
       "pulledAt": "2026-12-25T00:24:10.784Z"
-    },
-    {
-      "id": 205,
-      "name": "forretress",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/205.png",
-      "types": [
-        "bug",
-        "steel"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-24T20:18:55.305Z"
     }
   ],
   "pokemon": {
@@ -1481,6 +1479,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T06:21:57.133Z",
       "lastPulledAt": "2026-09-28T06:21:57.133Z"
+    },
+    "378": {
+      "id": 378,
+      "name": "regice",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T00:09:39.665Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T00:09:39.665Z",
+      "lastPulledAt": "2026-12-27T00:09:39.665Z"
     },
     "379": {
       "id": 379,
