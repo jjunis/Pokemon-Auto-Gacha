@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 289,
-  "updatedAt": "2026-12-28T02:08:05.843Z",
+  "totalPulls": 290,
+  "updatedAt": "2026-12-28T09:45:28.738Z",
   "lastPull": {
-    "id": 849,
-    "name": "toxtricity-amped",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png",
+    "id": 963,
+    "name": "finizen",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
     "types": [
-      "electric",
-      "poison"
+      "water"
     ],
-    "totalStats": 502,
-    "grade": "SR",
-    "pulledAt": "2026-12-28T02:08:05.843Z"
+    "totalStats": 315,
+    "grade": "N",
+    "pulledAt": "2026-12-28T09:45:28.738Z"
   },
   "pulls": [
+    {
+      "id": 963,
+      "name": "finizen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-28T09:45:28.738Z"
+    },
     {
       "id": 849,
       "name": "toxtricity-amped",
@@ -119,17 +129,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-26T11:28:38.443Z"
-    },
-    {
-      "id": 456,
-      "name": "finneon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/456.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-12-26T04:52:57.990Z"
     }
   ],
   "pokemon": {
@@ -3772,6 +3771,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T23:06:48.363Z",
       "lastPulledAt": "2026-11-07T23:06:48.363Z"
+    },
+    "963": {
+      "id": 963,
+      "name": "finizen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-28T09:45:28.738Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T09:45:28.738Z",
+      "lastPulledAt": "2026-12-28T09:45:28.738Z"
     },
     "968": {
       "id": 968,
