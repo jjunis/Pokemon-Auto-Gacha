@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 291,
-  "updatedAt": "2026-12-28T20:23:20.878Z",
+  "totalPulls": 292,
+  "updatedAt": "2026-12-29T03:08:30.932Z",
   "lastPull": {
-    "id": 490,
-    "name": "manaphy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png",
+    "id": 148,
+    "name": "dragonair",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
     "types": [
-      "water"
+      "dragon"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-28T20:23:20.878Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-29T03:08:30.932Z"
   },
   "pulls": [
+    {
+      "id": 148,
+      "name": "dragonair",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-29T03:08:30.932Z"
+    },
     {
       "id": 490,
       "name": "manaphy",
@@ -117,17 +128,6 @@
       "totalStats": 244,
       "grade": "N",
       "pulledAt": "2026-12-26T20:42:42.324Z"
-    },
-    {
-      "id": 218,
-      "name": "slugma",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 250,
-      "grade": "N",
-      "pulledAt": "2026-12-26T16:57:20.747Z"
     }
   ],
   "pokemon": {
@@ -635,10 +635,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-09-23T23:05:10.365Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T23:05:10.365Z",
-      "lastPulledAt": "2026-09-23T23:05:10.365Z"
+      "lastPulledAt": "2026-12-29T03:08:30.932Z"
     },
     "162": {
       "id": 162,
