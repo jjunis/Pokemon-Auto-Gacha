@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 293,
-  "updatedAt": "2026-12-29T10:54:50.038Z",
+  "totalPulls": 294,
+  "updatedAt": "2026-12-29T18:33:40.564Z",
   "lastPull": {
-    "id": 69,
-    "name": "bellsprout",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+    "id": 305,
+    "name": "lairon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png",
     "types": [
-      "grass",
-      "poison"
+      "steel",
+      "rock"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-29T10:54:50.038Z"
+    "totalStats": 430,
+    "grade": "R",
+    "pulledAt": "2026-12-29T18:33:40.564Z"
   },
   "pulls": [
+    {
+      "id": 305,
+      "name": "lairon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png",
+      "types": [
+        "steel",
+        "rock"
+      ],
+      "totalStats": 430,
+      "grade": "R",
+      "pulledAt": "2026-12-29T18:33:40.564Z"
+    },
     {
       "id": 69,
       "name": "bellsprout",
@@ -118,17 +130,6 @@
       "totalStats": 478,
       "grade": "R",
       "pulledAt": "2026-12-27T05:44:07.694Z"
-    },
-    {
-      "id": 378,
-      "name": "regice",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/378.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T00:09:39.665Z"
     }
   ],
   "pokemon": {
@@ -1282,6 +1283,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-18T18:53:33.819Z",
       "lastPulledAt": "2026-11-18T18:53:33.819Z"
+    },
+    "305": {
+      "id": 305,
+      "name": "lairon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png",
+      "types": [
+        "steel",
+        "rock"
+      ],
+      "totalStats": 430,
+      "grade": "R",
+      "pulledAt": "2026-12-29T18:33:40.564Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T18:33:40.564Z",
+      "lastPulledAt": "2026-12-29T18:33:40.564Z"
     },
     "306": {
       "id": 306,
