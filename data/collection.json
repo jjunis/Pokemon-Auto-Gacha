@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 294,
-  "updatedAt": "2026-12-29T18:33:40.564Z",
+  "totalPulls": 295,
+  "updatedAt": "2026-12-29T23:55:10.540Z",
   "lastPull": {
-    "id": 305,
-    "name": "lairon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png",
+    "id": 976,
+    "name": "veluza",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png",
     "types": [
-      "steel",
-      "rock"
+      "water",
+      "psychic"
     ],
-    "totalStats": 430,
+    "totalStats": 478,
     "grade": "R",
-    "pulledAt": "2026-12-29T18:33:40.564Z"
+    "pulledAt": "2026-12-29T23:55:10.540Z"
   },
   "pulls": [
+    {
+      "id": 976,
+      "name": "veluza",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-29T23:55:10.540Z"
+    },
     {
       "id": 305,
       "name": "lairon",
@@ -118,18 +130,6 @@
       "totalStats": 275,
       "grade": "N",
       "pulledAt": "2026-12-27T12:09:45.779Z"
-    },
-    {
-      "id": 740,
-      "name": "crabominable",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/740.png",
-      "types": [
-        "fighting",
-        "ice"
-      ],
-      "totalStats": 478,
-      "grade": "R",
-      "pulledAt": "2026-12-27T05:44:07.694Z"
     }
   ],
   "pokemon": {
@@ -3879,6 +3879,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T17:20:40.971Z",
       "lastPulledAt": "2026-09-22T17:20:40.971Z"
+    },
+    "976": {
+      "id": 976,
+      "name": "veluza",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 478,
+      "grade": "R",
+      "pulledAt": "2026-12-29T23:55:10.540Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T23:55:10.540Z",
+      "lastPulledAt": "2026-12-29T23:55:10.540Z"
     },
     "978": {
       "id": 978,
