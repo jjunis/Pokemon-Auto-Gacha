@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 292,
-  "updatedAt": "2026-12-29T03:08:30.932Z",
+  "totalPulls": 293,
+  "updatedAt": "2026-12-29T10:54:50.038Z",
   "lastPull": {
-    "id": 148,
-    "name": "dragonair",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/148.png",
+    "id": 69,
+    "name": "bellsprout",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
     "types": [
-      "dragon"
+      "grass",
+      "poison"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-29T03:08:30.932Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-29T10:54:50.038Z"
   },
   "pulls": [
+    {
+      "id": 69,
+      "name": "bellsprout",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-29T10:54:50.038Z"
+    },
     {
       "id": 148,
       "name": "dragonair",
@@ -116,18 +129,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-27T00:09:39.665Z"
-    },
-    {
-      "id": 415,
-      "name": "combee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/415.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 244,
-      "grade": "N",
-      "pulledAt": "2026-12-26T20:42:42.324Z"
     }
   ],
   "pokemon": {
@@ -347,6 +348,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-16T01:57:47.132Z",
       "lastPulledAt": "2026-11-16T01:57:47.132Z"
+    },
+    "69": {
+      "id": 69,
+      "name": "bellsprout",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-29T10:54:50.038Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T10:54:50.038Z",
+      "lastPulledAt": "2026-12-29T10:54:50.038Z"
     },
     "70": {
       "id": 70,
