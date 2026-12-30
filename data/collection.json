@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 296,
-  "updatedAt": "2026-12-30T05:17:37.610Z",
+  "totalPulls": 297,
+  "updatedAt": "2026-12-30T12:57:49.917Z",
   "lastPull": {
-    "id": 768,
-    "name": "golisopod",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png",
+    "id": 22,
+    "name": "fearow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
     "types": [
-      "bug",
-      "water"
+      "normal",
+      "flying"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-30T05:17:37.610Z"
+    "totalStats": 442,
+    "grade": "R",
+    "pulledAt": "2026-12-30T12:57:49.917Z"
   },
   "pulls": [
+    {
+      "id": 22,
+      "name": "fearow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 442,
+      "grade": "R",
+      "pulledAt": "2026-12-30T12:57:49.917Z"
+    },
     {
       "id": 768,
       "name": "golisopod",
@@ -119,18 +131,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-27T22:08:53.220Z"
-    },
-    {
-      "id": 520,
-      "name": "tranquill",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/520.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 358,
-      "grade": "N",
-      "pulledAt": "2026-12-27T18:03:59.220Z"
     }
   ],
   "pokemon": {
@@ -195,6 +195,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-23T07:24:00.520Z",
       "lastPulledAt": "2026-12-23T07:24:00.520Z"
+    },
+    "22": {
+      "id": 22,
+      "name": "fearow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 442,
+      "grade": "R",
+      "pulledAt": "2026-12-30T12:57:49.917Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T12:57:49.917Z",
+      "lastPulledAt": "2026-12-30T12:57:49.917Z"
     },
     "27": {
       "id": 27,
