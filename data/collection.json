@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 297,
-  "updatedAt": "2026-12-30T12:57:49.917Z",
+  "totalPulls": 298,
+  "updatedAt": "2026-12-30T20:09:27.715Z",
   "lastPull": {
-    "id": 22,
-    "name": "fearow",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+    "id": 477,
+    "name": "dusknoir",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
     "types": [
-      "normal",
-      "flying"
+      "ghost"
     ],
-    "totalStats": 442,
-    "grade": "R",
-    "pulledAt": "2026-12-30T12:57:49.917Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-30T20:09:27.715Z"
   },
   "pulls": [
+    {
+      "id": 477,
+      "name": "dusknoir",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T20:09:27.715Z"
+    },
     {
       "id": 22,
       "name": "fearow",
@@ -119,18 +129,6 @@
       "totalStats": 502,
       "grade": "SR",
       "pulledAt": "2026-12-28T02:08:05.843Z"
-    },
-    {
-      "id": 589,
-      "name": "escavalier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
-      "types": [
-        "bug",
-        "steel"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-27T22:08:53.220Z"
     }
   ],
   "pokemon": {
@@ -1917,6 +1915,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T22:23:57.323Z",
       "lastPulledAt": "2026-11-19T08:37:06.260Z"
+    },
+    "477": {
+      "id": 477,
+      "name": "dusknoir",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T20:09:27.715Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T20:09:27.715Z",
+      "lastPulledAt": "2026-12-30T20:09:27.715Z"
     },
     "478": {
       "id": 478,
