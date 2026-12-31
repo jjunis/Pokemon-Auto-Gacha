@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 298,
-  "updatedAt": "2026-12-30T20:09:27.715Z",
+  "totalPulls": 299,
+  "updatedAt": "2026-12-31T01:02:47.755Z",
   "lastPull": {
-    "id": 477,
-    "name": "dusknoir",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
+    "id": 40,
+    "name": "wigglytuff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
     "types": [
-      "ghost"
+      "normal",
+      "fairy"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-30T20:09:27.715Z"
+    "totalStats": 435,
+    "grade": "R",
+    "pulledAt": "2026-12-31T01:02:47.755Z"
   },
   "pulls": [
+    {
+      "id": 40,
+      "name": "wigglytuff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "totalStats": 435,
+      "grade": "R",
+      "pulledAt": "2026-12-31T01:02:47.755Z"
+    },
     {
       "id": 477,
       "name": "dusknoir",
@@ -117,18 +130,6 @@
       "totalStats": 315,
       "grade": "N",
       "pulledAt": "2026-12-28T09:45:28.738Z"
-    },
-    {
-      "id": 849,
-      "name": "toxtricity-amped",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/849.png",
-      "types": [
-        "electric",
-        "poison"
-      ],
-      "totalStats": 502,
-      "grade": "SR",
-      "pulledAt": "2026-12-28T02:08:05.843Z"
     }
   ],
   "pokemon": {
@@ -272,6 +273,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-25T06:45:37.950Z",
       "lastPulledAt": "2026-12-25T06:45:37.950Z"
+    },
+    "40": {
+      "id": 40,
+      "name": "wigglytuff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "totalStats": 435,
+      "grade": "R",
+      "pulledAt": "2026-12-31T01:02:47.755Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T01:02:47.755Z",
+      "lastPulledAt": "2026-12-31T01:02:47.755Z"
     },
     "43": {
       "id": 43,
