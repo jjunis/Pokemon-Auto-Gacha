@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 300,
-  "updatedAt": "2026-12-31T07:54:33.319Z",
+  "totalPulls": 301,
+  "updatedAt": "2026-12-31T16:01:24.171Z",
   "lastPull": {
-    "id": 471,
-    "name": "glaceon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
+    "id": 140,
+    "name": "kabuto",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
     "types": [
-      "ice"
+      "rock",
+      "water"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-31T07:54:33.319Z"
+    "totalStats": 355,
+    "grade": "N",
+    "pulledAt": "2026-12-31T16:01:24.171Z"
   },
   "pulls": [
+    {
+      "id": 140,
+      "name": "kabuto",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "totalStats": 355,
+      "grade": "N",
+      "pulledAt": "2026-12-31T16:01:24.171Z"
+    },
     {
       "id": 471,
       "name": "glaceon",
@@ -118,17 +131,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-29T03:08:30.932Z"
-    },
-    {
-      "id": 490,
-      "name": "manaphy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-28T20:23:20.878Z"
     }
   ],
   "pokemon": {
@@ -673,6 +675,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-22T21:06:04.393Z",
       "lastPulledAt": "2026-12-22T21:06:04.393Z"
+    },
+    "140": {
+      "id": 140,
+      "name": "kabuto",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "totalStats": 355,
+      "grade": "N",
+      "pulledAt": "2026-12-31T16:01:24.171Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T16:01:24.171Z",
+      "lastPulledAt": "2026-12-31T16:01:24.171Z"
     },
     "148": {
       "id": 148,
