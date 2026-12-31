@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 299,
-  "updatedAt": "2026-12-31T01:02:47.755Z",
+  "totalPulls": 300,
+  "updatedAt": "2026-12-31T07:54:33.319Z",
   "lastPull": {
-    "id": 40,
-    "name": "wigglytuff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+    "id": 471,
+    "name": "glaceon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
     "types": [
-      "normal",
-      "fairy"
+      "ice"
     ],
-    "totalStats": 435,
-    "grade": "R",
-    "pulledAt": "2026-12-31T01:02:47.755Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-31T07:54:33.319Z"
   },
   "pulls": [
+    {
+      "id": 471,
+      "name": "glaceon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T07:54:33.319Z"
+    },
     {
       "id": 40,
       "name": "wigglytuff",
@@ -119,17 +129,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-28T20:23:20.878Z"
-    },
-    {
-      "id": 963,
-      "name": "finizen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 315,
-      "grade": "N",
-      "pulledAt": "2026-12-28T09:45:28.738Z"
     }
   ],
   "pokemon": {
@@ -1900,6 +1899,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T22:58:06.057Z",
       "lastPulledAt": "2026-09-19T22:58:06.057Z"
+    },
+    "471": {
+      "id": 471,
+      "name": "glaceon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T07:54:33.319Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T07:54:33.319Z",
+      "lastPulledAt": "2026-12-31T07:54:33.319Z"
     },
     "472": {
       "id": 472,
