@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 304,
-  "updatedAt": "2027-01-01T10:07:30.355Z",
+  "totalPulls": 305,
+  "updatedAt": "2027-01-01T18:10:18.889Z",
   "lastPull": {
-    "id": 635,
-    "name": "hydreigon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png",
+    "id": 972,
+    "name": "houndstone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
     "types": [
-      "dark",
-      "dragon"
+      "ghost"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2027-01-01T10:07:30.355Z"
+    "totalStats": 488,
+    "grade": "R",
+    "pulledAt": "2027-01-01T18:10:18.889Z"
   },
   "pulls": [
+    {
+      "id": 972,
+      "name": "houndstone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 488,
+      "grade": "R",
+      "pulledAt": "2027-01-01T18:10:18.889Z"
+    },
     {
       "id": 635,
       "name": "hydreigon",
@@ -119,18 +129,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-30T05:17:37.610Z"
-    },
-    {
-      "id": 976,
-      "name": "veluza",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 478,
-      "grade": "R",
-      "pulledAt": "2026-12-29T23:55:10.540Z"
     }
   ],
   "pokemon": {
@@ -3987,10 +3985,10 @@
       "totalStats": 488,
       "grade": "R",
       "pulledAt": "2026-12-04T09:15:28.153Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-04T09:15:28.153Z",
-      "lastPulledAt": "2026-12-04T09:15:28.153Z"
+      "lastPulledAt": "2027-01-01T18:10:18.889Z"
     },
     "974": {
       "id": 974,
