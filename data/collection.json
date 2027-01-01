@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 305,
-  "updatedAt": "2027-01-01T18:10:18.889Z",
+  "totalPulls": 306,
+  "updatedAt": "2027-01-01T23:50:38.648Z",
   "lastPull": {
-    "id": 972,
-    "name": "houndstone",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+    "id": 761,
+    "name": "bounsweet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png",
     "types": [
-      "ghost"
+      "grass"
     ],
-    "totalStats": 488,
-    "grade": "R",
-    "pulledAt": "2027-01-01T18:10:18.889Z"
+    "totalStats": 210,
+    "grade": "N",
+    "pulledAt": "2027-01-01T23:50:38.648Z"
   },
   "pulls": [
+    {
+      "id": 761,
+      "name": "bounsweet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 210,
+      "grade": "N",
+      "pulledAt": "2027-01-01T23:50:38.648Z"
+    },
     {
       "id": 972,
       "name": "houndstone",
@@ -117,18 +128,6 @@
       "totalStats": 442,
       "grade": "R",
       "pulledAt": "2026-12-30T12:57:49.917Z"
-    },
-    {
-      "id": 768,
-      "name": "golisopod",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png",
-      "types": [
-        "bug",
-        "water"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-30T05:17:37.610Z"
     }
   ],
   "pokemon": {
@@ -3079,6 +3078,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T16:42:14.179Z",
       "lastPulledAt": "2026-09-16T16:42:14.179Z"
+    },
+    "761": {
+      "id": 761,
+      "name": "bounsweet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 210,
+      "grade": "N",
+      "pulledAt": "2027-01-01T23:50:38.648Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T23:50:38.648Z",
+      "lastPulledAt": "2027-01-01T23:50:38.648Z"
     },
     "765": {
       "id": 765,
