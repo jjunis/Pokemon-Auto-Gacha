@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 303,
-  "updatedAt": "2027-01-01T02:29:26.714Z",
+  "totalPulls": 304,
+  "updatedAt": "2027-01-01T10:07:30.355Z",
   "lastPull": {
-    "id": 932,
-    "name": "nacli",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
+    "id": 635,
+    "name": "hydreigon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png",
     "types": [
-      "rock"
+      "dark",
+      "dragon"
     ],
-    "totalStats": 280,
-    "grade": "N",
-    "pulledAt": "2027-01-01T02:29:26.714Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2027-01-01T10:07:30.355Z"
   },
   "pulls": [
+    {
+      "id": 635,
+      "name": "hydreigon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png",
+      "types": [
+        "dark",
+        "dragon"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2027-01-01T10:07:30.355Z"
+    },
     {
       "id": 932,
       "name": "nacli",
@@ -118,18 +131,6 @@
       "totalStats": 478,
       "grade": "R",
       "pulledAt": "2026-12-29T23:55:10.540Z"
-    },
-    {
-      "id": 305,
-      "name": "lairon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png",
-      "types": [
-        "steel",
-        "rock"
-      ],
-      "totalStats": 430,
-      "grade": "R",
-      "pulledAt": "2026-12-29T18:33:40.564Z"
     }
   ],
   "pokemon": {
@@ -2628,6 +2629,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T01:44:27.237Z",
       "lastPulledAt": "2026-11-14T01:44:27.237Z"
+    },
+    "635": {
+      "id": 635,
+      "name": "hydreigon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png",
+      "types": [
+        "dark",
+        "dragon"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2027-01-01T10:07:30.355Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T10:07:30.355Z",
+      "lastPulledAt": "2027-01-01T10:07:30.355Z"
     },
     "646": {
       "id": 646,
