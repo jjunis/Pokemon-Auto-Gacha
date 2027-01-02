@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 307,
-  "updatedAt": "2027-01-02T05:07:28.717Z",
+  "totalPulls": 308,
+  "updatedAt": "2027-01-02T12:09:25.032Z",
   "lastPull": {
-    "id": 155,
-    "name": "cyndaquil",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+    "id": 506,
+    "name": "lillipup",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
     "types": [
-      "fire"
+      "normal"
     ],
-    "totalStats": 309,
+    "totalStats": 275,
     "grade": "N",
-    "pulledAt": "2027-01-02T05:07:28.717Z"
+    "pulledAt": "2027-01-02T12:09:25.032Z"
   },
   "pulls": [
+    {
+      "id": 506,
+      "name": "lillipup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2027-01-02T12:09:25.032Z"
+    },
     {
       "id": 155,
       "name": "cyndaquil",
@@ -116,17 +127,6 @@
       "totalStats": 435,
       "grade": "R",
       "pulledAt": "2026-12-31T01:02:47.755Z"
-    },
-    {
-      "id": 477,
-      "name": "dusknoir",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/477.png",
-      "types": [
-        "ghost"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-30T20:09:27.715Z"
     }
   ],
   "pokemon": {
@@ -2116,6 +2116,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-13T06:37:04.995Z",
       "lastPulledAt": "2026-12-13T06:37:04.995Z"
+    },
+    "506": {
+      "id": 506,
+      "name": "lillipup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2027-01-02T12:09:25.032Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T12:09:25.032Z",
+      "lastPulledAt": "2027-01-02T12:09:25.032Z"
     },
     "509": {
       "id": 509,
