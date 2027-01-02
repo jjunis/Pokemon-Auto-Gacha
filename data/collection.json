@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 306,
-  "updatedAt": "2027-01-01T23:50:38.648Z",
+  "totalPulls": 307,
+  "updatedAt": "2027-01-02T05:07:28.717Z",
   "lastPull": {
-    "id": 761,
-    "name": "bounsweet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/761.png",
+    "id": 155,
+    "name": "cyndaquil",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
     "types": [
-      "grass"
+      "fire"
     ],
-    "totalStats": 210,
+    "totalStats": 309,
     "grade": "N",
-    "pulledAt": "2027-01-01T23:50:38.648Z"
+    "pulledAt": "2027-01-02T05:07:28.717Z"
   },
   "pulls": [
+    {
+      "id": 155,
+      "name": "cyndaquil",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2027-01-02T05:07:28.717Z"
+    },
     {
       "id": 761,
       "name": "bounsweet",
@@ -116,18 +127,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-30T20:09:27.715Z"
-    },
-    {
-      "id": 22,
-      "name": "fearow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 442,
-      "grade": "R",
-      "pulledAt": "2026-12-30T12:57:49.917Z"
     }
   ],
   "pokemon": {
@@ -703,6 +702,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T23:05:10.365Z",
       "lastPulledAt": "2026-12-29T03:08:30.932Z"
+    },
+    "155": {
+      "id": 155,
+      "name": "cyndaquil",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2027-01-02T05:07:28.717Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T05:07:28.717Z",
+      "lastPulledAt": "2027-01-02T05:07:28.717Z"
     },
     "162": {
       "id": 162,
